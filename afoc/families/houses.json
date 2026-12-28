@@ -1076,7 +1076,7 @@
   "name": "House Goodbrook",
   "region": "The Riverlands",
   "seat": "Goodbrook Shore",
-  "lord": "Whent",
+  "lord": "Darry",
   "houses": [
    "Goodbrook"
   ],
@@ -1251,7 +1251,7 @@
   "key": "nutt",
   "name": "House Nutt",
   "region": "The Riverlands",
-  "seat": "Nutt's Ferry",
+  "seat": "Darry",
   "lord": "Darry",
   "houses": [
    "Nutt"
@@ -1283,7 +1283,7 @@
   "key": "pemford",
   "name": "House Pemford",
   "region": "The Riverlands",
-  "seat": "Pemford",
+  "seat": "Seagard",
   "lord": "Mallister",
   "houses": [
    "Pemford"
@@ -2355,8 +2355,8 @@
   "key": "bettley",
   "name": "House Bettley",
   "region": "The Westerlands",
-  "seat": "Bettley Pit",
-  "lord": "Yarwyck",
+  "seat": "Sarsfield",
+  "lord": "Sarsfield",
   "houses": [
    "Bettley"
   ],
@@ -2515,8 +2515,8 @@
   "key": "ferren",
   "name": "House Ferren",
   "region": "The Westerlands",
-  "seat": "Ferrenfield",
-  "lord": "Yarwyck",
+  "seat": "Sarsfield",
+  "lord": "Sarsfield",
   "houses": [
    "Ferren"
   ],
@@ -2756,7 +2756,7 @@
   "name": "House Myatt",
   "region": "The Westerlands",
   "seat": "Myatt's Lode",
-  "lord": "Yarwyck",
+  "lord": "Lefford",
   "houses": [
    "Myatt"
   ],
@@ -2948,7 +2948,7 @@
   "name": "House Yarwyck",
   "region": "The Westerlands",
   "seat": "Oxcross",
-  "lord": "",
+  "lord": "Sarsfield",
   "houses": [
    "Yarwyck"
   ],
