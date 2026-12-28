@@ -63,6 +63,7 @@ main,footer{position:relative}main>*{position:relative;z-index:1}footer,.hero{z-
 .over{position:absolute;inset:0 0 0 auto;width:35%;padding-right:var(--gut);pointer-events:none}.over a{pointer-events:auto}
 .intro{padding-top:16vh}.intro p{margin-top:16px}
 .over ol{list-style:none;margin:0;padding:0}.over li{position:absolute;pointer-events:auto;color:var(--soft);transition:color .4s}
+.over li h3 a{text-decoration:none}.over li h3 a:hover{text-decoration:underline;text-decoration-color:var(--ember);text-decoration-thickness:2px}
 .over li h3{color:#aeb7b7;transition:color .4s}.over li p{margin:4px 0 0}.over li.here{color:var(--text)}.over li.here h3{color:#fff}
 .realm.still .view{position:relative;height:auto}
 

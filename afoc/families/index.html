@@ -69,9 +69,10 @@ main{position:relative}#cloth{position:absolute;z-index:0;pointer-events:none}.s
 .hung .stage .tree path{stroke:#e6e3d6;stroke-width:2.4}.hung .stage .tree svg{filter:drop-shadow(0 0 2px #000c)}.hung .stage .p{box-shadow:0 2px 10px #0008}.hung .stage .p:hover,.hung .stage .p.on{box-shadow:0 0 0 3px #e8ac66}
 .hung .stage .p.ghost,.hung .stage .more{background:#0e1417d9;color:#d9d8cf;border-radius:6px}.hung .stage .more{padding:4px 6px}
 .stage,.scroll{scrollbar-width:none}.stage::-webkit-scrollbar,.scroll::-webkit-scrollbar{display:none}.stage{touch-action:pan-x pan-y}
+.enc,.enc a{color:inherit}.enc{font-weight:700}p.enc{margin:12px 0 0;font-weight:400}
 .arms{margin:0;padding:12px 24px 0;color:var(--soft);max-width:75ch}.big .arms{display:none}
 </style></head><body>
-<p style="margin:0;padding:0 24px;background:#0e1417"><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px;color:#fff;font:600 23px Grenze,Alegreya,serif">A Feast of Crowns</a></p><header><nav aria-label="Houses"><span id="tabs" style="display:contents"></span><select id="pick" aria-label="All houses"></select><div class="find"><input id="q" type="search" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><div id="hits" hidden></div></div></nav>
+<p style="margin:0;padding:0 24px;background:#0e1417"><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px;color:#fff;font:600 23px Grenze,Alegreya,serif;margin-right:28px">A Feast of Crowns</a><a href="../encyclopedia/index.html" style="display:inline-flex;align-items:center;min-height:44px;color:#fff">Encyclopedia</a></p><header><nav aria-label="Houses"><span id="tabs" style="display:contents"></span><select id="pick" aria-label="All houses"></select><div class="find"><input id="q" type="search" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><div id="hits" hidden></div></div></nav>
 <h1 id="name">Loading the trees</h1><p id="facts"></p></header>
 <div class="key"><span><i class="h"></i>Leads the family</span><span><i class="o"></i>Made up by us</span><span><i class="l"></i>Link only hinted at</span><span class="p" style="all:unset;display:inline-flex">⚔&#xFE0E; Leads armies, or is in reserve</span><span>“About” means an estimated age. Click a card for more.</span></div>
 <main id="main"></main><aside id="info" hidden aria-live="polite"></aside>
@@ -256,4 +257,4 @@ Promise.all(['houses.json','people.json'].map(u=>fetch(u).then(r=>r.json()))).th
   try{await Promise.race([Promise.all(['400','500','700'].map(w=>document.fonts.load(w+' 16px "Alegreya Sans"')).concat(document.fonts.load('700 40px Alegreya'))),new Promise(r=>setTimeout(r,1500))])}catch(e){}
   route();addEventListener('hashchange',()=>{if('#'+cur.key!==location.hash)route()})}).catch(e=>{$('name').textContent='The trees could not be loaded';$('facts').textContent='Reload the page to try again.'});
 }
-</script><script src="banner.js"></script></body></html>
+</script><script src="banner.js"></script><script src="links.js"></script></body></html>
