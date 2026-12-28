@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' blob:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-iAKpHEX2LTv6KQ/P527GcwLCTFQ47NAUErWDi9HF7qM='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex, nofollow">
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' blob:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-0DyeIRwlx+4Oi7QtcfxCUjS9a6bDZg5vYGx/98zRTPQ='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex, nofollow">
 <title>Westeros family trees</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="../fonts/fonts.css">
@@ -68,6 +68,7 @@ header{background:color-mix(in srgb,var(--ground) 38%,#0e1417);color:#f0eee4}#pi
 main{position:relative}#cloth{position:absolute;z-index:0;pointer-events:none}.stage{position:relative;z-index:1}.big main{position:fixed}
 .hung .stage .tree path{stroke:#e6e3d6;stroke-width:2.4}.hung .stage .tree svg{filter:drop-shadow(0 0 2px #000c)}.hung .stage .p{box-shadow:0 2px 10px #0008}.hung .stage .p:hover,.hung .stage .p.on{box-shadow:0 0 0 3px #e8ac66}
 .hung .stage .p.ghost,.hung .stage .more{background:#0e1417d9;color:#d9d8cf;border-radius:6px}.hung .stage .more{padding:4px 6px}
+.stage,.scroll{scrollbar-width:none}.stage::-webkit-scrollbar,.scroll::-webkit-scrollbar{display:none}.stage{touch-action:pan-x pan-y}
 .arms{margin:0;padding:12px 24px 0;color:var(--soft);max-width:75ch}.big .arms{display:none}
 </style></head><body>
 <p style="margin:0;padding:0 24px;background:#0e1417"><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px;color:#fff;font:600 23px Grenze,Alegreya,serif">A Feast of Crowns</a></p><header><nav aria-label="Houses"><span id="tabs" style="display:contents"></span><select id="pick" aria-label="All houses"></select><div class="find"><input id="q" type="search" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><div id="hits" hidden></div></div></nav>
@@ -184,9 +185,11 @@ function stage(m,here){ // the main tree in a window of its own: scroll, drag, z
     const g=fit.getBoundingClientRect();st.scrollLeft+=g.left+px*z-(s.left+cx);st.scrollTop+=g.top+py*z-(s.top+cy)};
   const best=()=>Math.min(1.25,(st.clientWidth-44)/tr.offsetWidth,(st.clientHeight-44)/tr.offsetHeight);
   const center=e=>{const a=e.getBoundingClientRect(),s=st.getBoundingClientRect();st.scrollLeft+=a.left+a.width/2-s.left-s.width/2;st.scrollTop+=a.top+a.height/2-s.top-s.height/2};
-  const start=()=>{const big=document.body.classList.contains('big');st.style.height='';const b=best(),w=b>=.8;set(w?b:.9);if(!big)st.style.height=Math.min(st.offsetHeight,Math.max(260,tr.offsetHeight*z+60))+'px';const h=tr.querySelector('.head');if(!w&&h)center(h)};
+  const frame=()=>{const W=tr.offsetWidth*z,H=tr.offsetHeight*z,cw=st.clientWidth,ch=st.clientHeight,x=fit.offsetLeft,y=fit.offsetTop,hold=(v,a,b)=>Math.max(a,Math.min(b,v)); // no empty half beside a tree that is larger than the window
+    st.scrollLeft=W+44<=cw?x+W/2-cw/2:hold(st.scrollLeft,x-22,x+W+22-cw);st.scrollTop=H+44<=ch?y+H/2-ch/2:hold(st.scrollTop,y-22,y+H+22-ch)};
+  const start=()=>{pad.style.padding=`${Math.round(innerHeight*.7)}px ${Math.round(st.clientWidth*.7)}px`;const big=document.body.classList.contains('big');st.style.height='';const b=best(),w=b>=.8;set(w?b:.9);if(!big)st.style.height=Math.min(st.offsetHeight,Math.max(420,tr.offsetHeight*z+60))+'px';const h=tr.querySelector('.head');if(!w&&h)center(h);else if(!w){st.scrollLeft=fit.offsetLeft+tr.offsetWidth*z/2-st.clientWidth/2;st.scrollTop=0}frame()};
   const btn=(t,l,f)=>{const b=el('button',0,t);if(l)b.setAttribute('aria-label',l);b.onclick=f;bar.append(b);return b};
-  btn('−','Zoom out',()=>set(z/1.2));bar.append(pc);btn('+','Zoom in',()=>set(z*1.2));btn('Whole tree','',()=>set(best()));
+  btn('−','Zoom out',()=>set(z/1.2));bar.append(pc);btn('+','Zoom in',()=>set(z*1.2));btn('Whole tree','',()=>{set(best());frame()});
   const full=btn('Full screen','',()=>{const on=!document.body.classList.contains('big');big(on);if(on)document.documentElement.requestFullscreen?.().catch(()=>{});else if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})});
   const big=on=>{document.body.classList.toggle('big',on);full.textContent=on?'Leave full screen':'Full screen';requestAnimationFrame(start)};
   btn(down?'Turn: left to right':'Turn: top to bottom','',()=>{down=!down;try{localStorage.setItem('layout',down?'down':'across')}catch(e){}const b=document.body.classList.contains('big');show(cur);if(b)view.big(true)});
@@ -195,8 +198,12 @@ function stage(m,here){ // the main tree in a window of its own: scroll, drag, z
     b.onclick=()=>{on[k]=!on[k];const w=document.body.classList.contains('big');show(cur);if(w)view.big(true);document.querySelector('.sift .'+k).focus()};f.append(b)}
   const sel=el('select'),able=p=>p.lead==='leads'||p.lead==='reserve';sel.id='army';sel.setAttribute('aria-label','Who leads armies');[['','Armies: everyone'],['able','⚔\uFE0E Leads or in reserve'],...Object.entries(LEAD)].forEach(([k,n])=>{const o=el('option',0,k?`${n} (${house.filter(p=>k==='able'?able(p):p.lead===k).length})`:n);o.value=k;sel.append(o)});sel.value=army;
   sel.onchange=()=>{army=sel.value;const w=document.body.classList.contains('big');show(cur);if(w)view.big(true);$('army').focus()};f.after(sel);
-  bar.append(el('span',0,'Click a colour to hide or show those people. Drag to move around. Ctrl and the mouse wheel zooms.'));
-  st.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const s=st.getBoundingClientRect();set(z*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))/300),e.clientX-s.left,e.clientY-s.top)},{passive:false});
+  bar.append(el('span',0,'Click a colour to hide or show those people. Drag to move around, and zoom with the mouse wheel or by pinching.'));
+  st.addEventListener('wheel',e=>{e.preventDefault();const s=st.getBoundingClientRect(),by=e.deltaY*(e.deltaMode?30:1)*(e.ctrlKey?3:1);set(z*Math.exp(-Math.max(-60,Math.min(60,by))/300),e.clientX-s.left,e.clientY-s.top)},{passive:false});
+  let gap=0;const two=e=>{const[a,b]=e.touches,s=st.getBoundingClientRect();return[Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY),(a.clientX+b.clientX)/2-s.left,(a.clientY+b.clientY)/2-s.top]};
+  st.addEventListener('touchstart',e=>{gap=e.touches.length===2?two(e)[0]:0},{passive:true});
+  st.addEventListener('touchmove',e=>{if(e.touches.length!==2||!gap)return;if(e.cancelable)e.preventDefault();const[g,x,y]=two(e);set(z*g/gap,x,y);gap=g},{passive:false});
+  st.addEventListener('keydown',e=>{if(e.target!==st||e.ctrlKey||e.metaKey||e.altKey)return;if(e.key==='+'||e.key==='=')set(z*1.2);else if(e.key==='-')set(z/1.2);else return;e.preventDefault()});
   let d=null,moved=false;st.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;d=[e.clientX,e.clientY,st.scrollLeft,st.scrollTop];moved=false});
   st.addEventListener('pointermove',e=>{if(!d)return;if(!(e.buttons&1)){d=null;st.classList.remove('drag');return}const x=e.clientX-d[0],y=e.clientY-d[1];if(!moved&&Math.hypot(x,y)<5)return;if(!moved){moved=true;st.classList.add('drag');st.setPointerCapture(e.pointerId)}st.scrollLeft=d[2]-x;st.scrollTop=d[3]-y});
   const end=()=>{d=null;st.classList.remove('drag')};st.addEventListener('pointerup',end);st.addEventListener('pointercancel',end);
