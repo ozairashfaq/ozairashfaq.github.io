@@ -675,7 +675,7 @@
   "key": "haigh",
   "name": "House Haigh",
   "region": "The Riverlands",
-  "seat": "Haigh's Cove",
+  "seat": "The Twins",
   "lord": "Frey",
   "houses": [
    "Haigh"
@@ -835,7 +835,7 @@
   "key": "vypern",
   "name": "House Vypern",
   "region": "The Riverlands",
-  "seat": "Vypern's Vale",
+  "seat": "The Twins",
   "lord": "Frey",
   "houses": [
    "Vypern"
@@ -1284,7 +1284,7 @@
   "name": "House Botley",
   "region": "The Iron Islands",
   "seat": "Lordsport",
-  "lord": "",
+  "lord": "Greyjoy",
   "houses": [
    "Botley"
   ],
@@ -1588,7 +1588,7 @@
   "name": "House Hetherspoon",
   "region": "The Westerlands",
   "seat": "Village of House Hetherspoon",
-  "lord": "Lannister of Lannisport",
+  "lord": "Lannister",
   "houses": [
    "Hetherspoon"
   ],
@@ -1636,7 +1636,7 @@
   "name": "House Lannister of Lannisport",
   "region": "The Westerlands",
   "seat": "Lannisport",
-  "lord": "",
+  "lord": "Lannister",
   "houses": [
    "Lannister of Lannisport"
   ],
@@ -1748,7 +1748,7 @@
   "name": "House Plumm",
   "region": "The Westerlands",
   "seat": "Village of House Plumm",
-  "lord": "Lannister of Lannisport",
+  "lord": "Lannister",
   "houses": [
    "Plumm"
   ],
