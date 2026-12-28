@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' blob:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'sha256-XKkEtx2zaX6r2lh6zoMSKi5SmC9cIZs8Epd0geNFuUI='; connect-src 'self'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex, nofollow">
+<title>Westeros family trees</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="../fonts/fonts.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141414);--ink:light-dark(#1b1b1b,#ececec);--soft:light-dark(#5c5c5c,#a9a9a9);--card:light-dark(#fff,#222);--gone:light-dark(#ececec,#1a1a1a);--edge:light-dark(#8b8b8b,#6a6a6a);--live:light-dark(#e3f4e6,#17341f);--live2:light-dark(#2c7d40,#5fbf77);--dead:light-dark(#f4e2e0,#3a2020);--dead2:light-dark(#a8433b,#d9837b);--lost:light-dark(#fff0c9,#3b2f0d);--lost2:light-dark(#8a6100,#e0b040);--ground:#56626d;--on:#fff;--line:#7d8a96}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--line);outline-offset:2px}
+header{background:var(--ground);color:var(--on);padding:10px 24px 14px}
+nav{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+nav button{background:none;border:0;border-bottom:3px solid transparent;min-height:44px;padding:6px 10px;cursor:pointer}
+nav button[aria-current=true]{border-color:currentColor;font-weight:700}
+#pick{height:44px;max-width:100%;padding:0 10px;border:1px solid currentColor;border-radius:4px;background:var(--ground);color:inherit;font:inherit}
+.find{position:relative;margin-left:auto;width:230px}
+.find input{width:100%;height:44px;padding:0 12px;border:1px solid currentColor;border-radius:4px;background:transparent}
+.find input::placeholder{color:inherit;opacity:.85}
+#hits{position:absolute;z-index:5;top:48px;left:0;right:0;background:var(--card);color:var(--ink);border-radius:4px;box-shadow:0 6px 24px #0006;overflow:hidden}
+#hits button{display:block;width:100%;text-align:left;background:none;border:0;padding:8px 12px;min-height:44px;cursor:pointer}
+#hits button:hover{background:var(--gone)}#hits p{margin:0;padding:10px 12px}
+h1{font:700 clamp(32px,4vw,44px)/1.05 Alegreya,Georgia,serif;margin:10px 0 4px}
+.none{padding:30px 24px}header p{margin:0}header p button{background:none;border:0;padding:4px 0;margin-right:10px;text-decoration:underline;cursor:pointer;font-weight:700}
+.key{display:flex;flex-wrap:wrap;gap:8px 20px;padding:14px 24px;font-size:15px;align-items:center}
+.key span{display:inline-flex;gap:8px;align-items:center}
+.key i{width:26px;height:18px;border-radius:3px;border:1px solid var(--edge);background:var(--card)}
+.key .h{background:var(--ground);border-color:var(--line)}.key .o{border-style:dashed;border-width:2px}
+.key .l{height:0;border:0;border-top:3px dotted var(--edge);border-radius:0}
+.scroll{overflow-x:auto;padding:4px 24px 24px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;padding:0 24px 10px;align-items:center}
+.bar button{min-height:44px;min-width:44px;padding:6px 14px;border:1px solid var(--edge);border-radius:4px;background:var(--card);cursor:pointer}
+.bar button:hover{background:var(--gone)}.bar output{min-width:48px;text-align:center}.bar span{color:var(--soft);font-size:15px}
+.stage{overflow:auto;height:max(440px,calc(100vh - 250px));border-block:1px solid var(--edge);cursor:grab;overscroll-behavior:contain}
+.stage.drag{cursor:grabbing;user-select:none}.stage.drag *{pointer-events:none}
+.pad{padding:20px;width:max-content;min-width:100%}.fit{margin:auto;position:relative}.fit .tree{transform-origin:0 0}
+.v .p,.v .p.sp{width:172px}.v .more{width:172px}
+.big header,.big .key,.big section.x,.big .scroll{display:none}.big main{position:fixed;inset:0;background:var(--bg);display:flex;flex-direction:column}.big .bar{padding-top:10px}.big .stage{flex:1;height:auto}
+.tree{position:relative}
+.tree svg{position:absolute;inset:0;overflow:visible;pointer-events:none}
+.tree path{fill:none;stroke:var(--line);stroke-width:2}
+.p{position:absolute;width:216px;text-align:left;border:1px solid var(--edge);border-radius:6px;background:var(--card);padding:6px 10px 7px;cursor:pointer;line-height:1.25}
+.p b{display:block;font-size:16.5px}.p small{display:block;font-size:14px;color:var(--soft)}
+.p.live{background:var(--live);border-color:var(--live2)}.p.dead{background:var(--dead);border-color:var(--dead2)}.p.lost{background:var(--lost);border-color:var(--lost2)}.p.dead b{font-weight:500}
+.p small{color:light-dark(#4a4a4a,#c4c4c4)}.p u,.key u{text-decoration:none;font-weight:700;margin-right:5px}.live u{color:var(--live2)}.dead u{color:var(--dead2)}.lost u{color:var(--lost2)}.p.head u{color:inherit}
+.p.ghost{background:none;border:1px dashed var(--edge);padding:3px 10px}.p.ghost b{font-weight:400;font-size:14px;color:var(--soft)}
+.sift{display:contents}.sift button{display:inline-flex;gap:6px;align-items:center}.sift .live{background:var(--live);border-color:var(--live2)}.sift .dead{background:var(--dead);border-color:var(--dead2)}.sift .lost{background:var(--lost);border-color:var(--lost2)}.sift button[aria-pressed=false]{background:none;border:1px dashed var(--edge);color:var(--soft);text-decoration:line-through}.sift u{text-decoration:none;font-weight:700}
+.p.sp{width:200px}.p.head{background:var(--ground);color:var(--on);border-color:var(--line)}.p.head small{color:inherit}
+.p.ours{border:2px dashed var(--edge)}.p em{font-style:normal;font-weight:700}
+.p .sw{display:table;margin-top:4px;padding:1px 7px;border-radius:3px;font-weight:700}.p .sw.leads{background:var(--ink);color:var(--card)}.p .sw.reserve{border:1px solid currentColor;padding:0 6px;font-weight:500}.bar select{min-height:44px;padding:0 10px;border:1px solid var(--edge);border-radius:4px;background:var(--card);color:inherit;font:inherit}
+.p:hover,.p.on{box-shadow:0 0 0 3px var(--line)}
+.more{position:absolute;width:216px;font-size:14px;line-height:1.3;color:var(--soft);margin:0;padding:4px 0}
+.more button{background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;color:var(--ink)}
+section.x{padding:6px 24px 20px}h2{font:700 24px/1.2 Alegreya,Georgia,serif;margin:12px 0 4px}
+section.x>p{margin:0 0 12px;color:var(--soft);max-width:70ch}
+.row{display:flex;flex-wrap:wrap;gap:12px}.row .p{position:static}
+.hint{display:flex;align-items:center;margin:14px 0 4px}.hint span{border:1px dotted var(--edge);border-width:2px;border-radius:6px;padding:5px 10px;font-size:15px}.hint i{width:40px;border-top:3px dotted var(--edge)}
+aside{position:fixed;z-index:9;right:16px;bottom:16px;width:min(400px,calc(100vw - 32px));max-height:70vh;overflow:auto;background:var(--card);border:1px solid var(--edge);border-radius:8px;box-shadow:0 10px 40px #0007;padding:16px 18px}
+aside h2{margin:0 48px 2px 0}aside .close{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:none;font-size:24px;cursor:pointer}
+dl{display:grid;grid-template-columns:88px minmax(0,1fr);gap:4px 12px;margin:10px 0 0}dt{color:var(--soft)}dd{margin:0}
+dd button{background:none;border:0;padding:0;text-decoration:underline;cursor:pointer;text-align:left}
+@media(max-width:600px){header,.key,.bar,.scroll,section.x{padding-left:16px;padding-right:16px}.find{width:100%;margin:6px 0 0}}
+</style></head><body>
+<p style="margin:0;padding:0 24px;background:#0e1417"><a href="../index.html" style="display:inline-flex;align-items:center;min-height:44px;color:#fff;font:600 23px Grenze,Alegreya,serif">A Feast of Crowns</a></p><header><nav aria-label="Houses"><span id="tabs" style="display:contents"></span><select id="pick" aria-label="All houses"></select><div class="find"><input id="q" type="search" placeholder="Find a person" aria-label="Find a person" autocomplete="off"><div id="hits" hidden></div></div></nav>
+<h1 id="name">Loading the trees</h1><p id="facts"></p></header>
+<div class="key"><span><i class="h"></i>Leads the family</span><span><i class="o"></i>Made up by us</span><span><i class="l"></i>Link only hinted at</span><span class="p" style="all:unset;display:inline-flex">⚔&#xFE0E; Leads armies, or is in reserve</span><span>“About” means an estimated age. Click a card for more.</span></div>
+<main id="main"></main><aside id="info" hidden aria-live="polite"></aside>
+<script>
+{
+const $=i=>document.getElementById(i),W=216,GAP=72,START=299,el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+let P={},ALL=[],T=[],cur,down=true,view;const on={live:true,dead:true,lost:true},KIND={live:['●','Alive'],dead:['✕','Dead'],lost:['?','Missing or unknown']},kind=p=>p.status==='alive'?'live':p.status==='dead'||p.status.startsWith('died')?'dead':'lost',LEAD={leads:'Leads armies',reserve:'Reserve',home:'Stays home',young:'Too young',cannot:'Cannot lead'},seen=p=>on[kind(p)]&&(!army||p.lead===army||army==='able'&&(p.lead==='leads'||p.lead==='reserve'));let army='';try{down=localStorage.getItem('layout')!=='across'}catch(e){}
+const short=n=>n.replace(/ \((son of|father|Hoster|Luthor|Doran|Eddard).*?\)/,'');
+const kids=p=>ALL.filter(c=>c.father===p.id||c.mother===p.id);
+const alive=p=>p.status==='alive';
+const born=p=>+p.born||0, about=p=>p.born_basis&&p.born_basis!=='known';
+const byBirth=(a,b)=>(born(a)||999)-(born(b)||999);
+function life(p){
+  if(p.status==='alive'){const a=START-born(p);return born(p)?(about(p)?'About ':'Age ')+(a||'under 1'):'Age unknown'}
+  if(p.status==='dead'){const y=/^\d+$/.test(p.died||'')&&born(p)&&!about(p)?(p.died-p.born?`, aged ${p.died-p.born}`:', as a baby'):'';return p.died?`Died ${p.died}${y}`:'Died before the start'}
+  if(p.status==='missing')return'Missing';
+  if(p.status.startsWith('died'))return'Died just before the start';
+  return'Not known if alive'}
+function card(p,sp){
+  if(!seen(p)&&!sp){const g=el('button','p ghost');g.append(el('b',0,short(p.name)));g.dataset.id=p.id;g.onclick=()=>info(p.id);return g}
+  const b=el('button','p '+kind(p)+(sp?' sp':'')+(p.source==='ours'?' ours':'')+(p.head&&cur.houses.includes(p.house)&&p.tie!=='household'?' head':''));
+  b.append(el('b',0,(sp?'⚭ ':'')+short(p.name)));
+  const s=el('small'),m=el('u',0,KIND[kind(p)][0]);m.setAttribute('aria-label',KIND[kind(p)][1]);s.append(m,life(p));if(p.source==='show')s.append(' · ',el('em',0,'show only'));if(p.source==='ours')s.append(' · ',el('em',0,'made up by us'));if(p.bastard)s.append(' · bastard');b.append(s);
+  if(p.role&&!sp)b.append(el('small',0,p.role[0].toUpperCase()+p.role.slice(1)));
+  if(p.lead==='leads'||p.lead==='reserve')b.append(el('small','sw '+p.lead,'⚔\uFE0E '+LEAD[p.lead]));
+  b.dataset.id=p.id;b.onclick=()=>info(p.id);return b}
+const go=id=>{const b=el('button',0,short(P[id].name));b.onclick=()=>open(id);return b};
+const MEMO=new Map();
+function nodes(t){if(MEMO.has(t))return MEMO.get(t);const s=new Set();MEMO.set(t,s);
+  const ok=p=>p.tie==='family'||p.tie&&p.tie.startsWith('kin');
+  ALL.forEach(p=>{if(ok(p)&&t.births.includes(p.birth))s.add(p.id)});
+  for(let n=-1;n!==s.size;){n=s.size;ALL.forEach(p=>{if(ok(p)&&t.houses.includes(p.also)&&(s.has(p.father)||s.has(p.mother)))s.add(p.id)})}
+  return s}
+function unions(p,N){ // one entry per partner, with the children they share
+  const ks=kids(p).sort(byBirth),sp=(p.spouses||'').split(' ').filter(Boolean),side=p.sex==='M'?'mother':'father';
+  const all=[...sp,...new Set(ks.map(k=>k[side]||'').filter(x=>!sp.includes(x)))];
+  return all.map(o=>{const q=P[o],twice=!!q&&FULL.has(q.id)&&p.sex==='F'; // twice: drawn with the husband, who is in this tree too
+    return{o:q&&seen(q)?q:null,by:q,twice,wed:sp.includes(o),k:ks.filter(k=>(k[side]||'')===o&&(FULL.has(k.id)?N.has(k.id)||twice&&seen(k):seen(k)))}}).filter(u=>u.o||u.k.length)}
+let FULL=new Set();
+function sift(F){ // people who pass the filter, and the ones needed to hold them together
+  const S=new Set(),busy=new Set(),need=id=>{if(S.has(id))return true;if(busy.has(id))return false;busy.add(id);const p=P[id];let y=seen(p)||(p.spouses||'').split(' ').some(s=>s&&!F.has(s)&&seen(P[s]));
+    kids(p).forEach(k=>{if(F.has(k.id)&&!(p.sex==='F'&&F.has(k.father))&&need(k.id))y=true;if(!F.has(k.id)&&seen(k))y=true});if(y)S.add(id);return y};
+  F.forEach(need);return S}
+function line(svg,d){const s=document.createElementNS('http://www.w3.org/2000/svg','path');s.setAttribute('d',d);svg.append(s)}
+function drawDown(box,root,N){ // one generation per row, brothers and sisters side by side
+  const tr=el('div','tree v'),svg=document.createElementNS('http://www.w3.org/2000/svg','svg'),CW=172,SG=14,UP=54,rows=[];tr.append(svg);box.append(tr);
+  const put=e=>{tr.append(e);return e};
+  const make=(p,g)=>{const n={g,cards:[put(card(p))],u:[]};
+    const us=unions(p,N).sort((a,b)=>!!a.o-!!b.o);
+    for(const u of us){const twice=u.twice,v={src:0,k:[],note:null};
+      if(u.o){const c=put(card(u.o,1));if(!u.wed)c.querySelector('b').textContent=short(u.o.name)+', not married';n.cards.push(c);v.src=n.cards.length-1}
+      const drawn=twice?[]:u.k.filter(k=>N.has(k.id)),other=twice?[]:u.k.filter(k=>!N.has(k.id));
+      if(twice&&u.k.length){v.note=el('p','more','Their children are drawn with ');v.note.append(go(u.by.id))}
+      else if(other.length){v.note=el('p','more',`Children in House ${other[0].birth||other[0].house}: `);other.forEach((k,i)=>{if(i)v.note.append(', ');v.note.append(go(k.id))})}
+      if(v.note)put(v.note);v.k=drawn.map(k=>make(k,g+1));n.u.push(v)}
+    return n};
+  const r=make(root,0);
+  const size=n=>{rows[n.g]=Math.max(rows[n.g]||0,...n.cards.map(c=>c.offsetHeight));n.w=n.cards.length*(CW+4)-4;
+    n.u.forEach(v=>{v.k.forEach(size);if(v.note)rows[n.g+1]=Math.max(rows[n.g+1]||0,v.note.offsetHeight)})};
+  size(r);const top=[0];rows.forEach((x,i)=>top[i+1]=top[i]+x+UP);
+  // each branch moves as close to its left neighbour as the cards in every row allow; parents sit above the middle of their children
+  const pack=n=>{const L=[],R=[];let first=true,lo=1e9,hi=-1e9;
+    n.u.forEach((v,ui)=>{const items=v.k.map(k=>({k,b:pack(k)}));if(v.note){const l=[],r2=[];l[n.g+1]=0;r2[n.g+1]=CW;items.push({b:{L:l,R:r2,mid:CW/2}})}
+      v.off=items.map((o,ii)=>{let s=0;if(!first){s=-1e9;o.b.L.forEach((x,g)=>{if(R[g]!=null)s=Math.max(s,R[g]-x+(ii||!ui?SG:SG*3))})}first=false;
+        o.b.L.forEach((x,g)=>{L[g]=Math.min(L[g]??1e9,x+s);R[g]=Math.max(R[g]??-1e9,o.b.R[g]+s)});lo=Math.min(lo,o.b.mid+s);hi=Math.max(hi,o.b.mid+s);return s})});
+    n.rx=first?0:(lo+hi)/2-n.w/2;L[n.g]=n.rx;R[n.g]=n.rx+n.w;return{L,R,mid:n.rx+CW/2}};
+  const b=pack(r),left=Math.min(...b.L),wide=Math.max(...b.R)-left;
+  const place=(n,x)=>{const y=top[n.g];n.x=x+n.rx;n.mid=n.x+CW/2;
+    n.u.forEach(v=>{v.at=v.k.map((k,i)=>{place(k,x+v.off[i]);return k.mid});if(v.note){const q=x+v.off[v.k.length];v.note.style.cssText=`left:${q}px;top:${top[n.g+1]}px;text-align:center`;v.at.push(q+CW/2)}v.t=v.at.length});
+    n.cards.forEach((e,i)=>{e.style.left=n.x+i*(CW+4)+'px';e.style.top=y+'px'});
+    const many=n.u.filter(v=>v.t);many.forEach((v,i)=>{const e=n.cards[v.src],h=e.offsetHeight,only=many.length===1&&n.cards.length===2&&v.src===1;
+      const sx=only?n.x+CW+2:n.x+v.src*(CW+4)+CW/2,sy=y+(only?Math.min(h,n.cards[0].offsetHeight)/2:h),rank=v.at.reduce((a,b)=>a+b,0)/v.at.length>sx?many.length-1-i:i,by=top[n.g+1]-UP/2+(rank-(many.length-1)/2)*8,ey=top[n.g+1];
+      for(const t of v.at){const d=t-sx,R=Math.min(8,Math.abs(d)/2),g=Math.sign(d);line(svg,Math.abs(d)<1?`M${sx} ${sy}V${ey}`:`M${sx} ${sy}V${by-R}Q${sx} ${by} ${sx+g*R} ${by}H${t-g*R}Q${t} ${by} ${t} ${by+R}V${ey}`)}})};
+  place(r,-left);tr.style.width=wide+'px';tr.style.height=top[rows.length]-UP+'px'}
+function draw(box,root,N){if(down)return drawDown(box,root,N);
+  const tr=el('div','tree'),svg=document.createElementNS('http://www.w3.org/2000/svg','svg');tr.append(svg);box.append(tr);
+  const put=(e,x)=>{e.style.left=x+'px';tr.append(e);return e};
+  const make=(p,x)=>{const n={x,me:put(card(p),x),u:[]};
+    for(const u of unions(p,N)){
+      const inBoth=u.twice;
+      const v={c:u.o?put(card(u.o,1),x+16):null,k:[],note:null};
+      if(v.c&&!u.wed)v.c.querySelector('b').textContent=short(u.o.name)+', not married';
+      const drawn=inBoth?[]:u.k.filter(k=>N.has(k.id)),other=inBoth?[]:u.k.filter(k=>!N.has(k.id));
+      if(inBoth&&u.k.length){v.note=el('p','more','Their children are drawn with ');v.note.append(go(u.by.id))}
+      else if(other.length){v.note=el('p','more',`Children in House ${other[0].birth||other[0].house}: `);other.forEach((k,i)=>{if(i)v.note.append(', ');v.note.append(go(k.id))})}
+      if(v.note)put(v.note,x+W+GAP);
+      v.k=drawn.map(k=>make(k,x+W+GAP));n.u.push(v)}
+    return n};
+  const r=make(root,0);let right=W;
+  const size=n=>{right=Math.max(right,n.x+W);n.mh=n.me.offsetHeight;n.h=n.mh;n.u.forEach(v=>{if(v.c){v.ch=v.c.offsetHeight;v.off=n.h+4;n.h+=v.ch+4}else v.off=0;if(v.note){right=Math.max(right,n.x+2*W+GAP);v.nh=v.note.offsetHeight}v.k.forEach(size);
+      v.t=v.k.reduce((a,k)=>a+k.T+10,0)+(v.note?v.nh+10:0)});
+    n.kt=n.u.reduce((a,v)=>a+v.t+(v.t?8:0),0);n.kt=Math.max(0,n.kt-18);n.T=Math.max(n.h,n.kt)};
+  size(r);
+  const place=(n,y)=>{const c=y+(n.T-n.kt)/2;n.y=y+(n.T-n.h)/2;n.me.style.top=n.y+'px';let q=c;const many=n.u.filter(v=>v.t).length;let i=0;
+    n.u.forEach(v=>{if(v.c)v.c.style.top=n.y+v.off+'px';if(!v.t)return;
+      const sy=v.c?n.y+v.off+v.ch/2:n.y+n.mh/2,sx=v.c?n.x+216:n.x+W,mx=n.x+W+GAP/2+(many-1-2*i++)*6;const ys=[];
+      v.k.forEach(k=>{place(k,q);ys.push(k.y+k.mh/2);q+=k.T+10});
+      if(v.note){v.note.style.top=q+'px';ys.push(q+v.nh/2);q+=v.nh+10}q+=8;
+      for(const t of ys){const s=document.createElementNS('http://www.w3.org/2000/svg','path'),x2=n.x+W+GAP,d=t-sy,R=Math.min(8,Math.abs(d)/2),g=Math.sign(d);
+        s.setAttribute('d',Math.abs(d)<1?`M${sx} ${sy}H${x2}`:`M${sx} ${sy}H${mx-R}Q${mx} ${sy} ${mx} ${sy+g*R}V${t-g*R}Q${mx} ${t} ${mx+R} ${t}H${x2}`);svg.append(s)}})};
+  place(r,0);tr.style.width=right+'px';tr.style.height=r.T+'px'}
+function stage(m,here){ // the main tree in a window of its own: scroll, drag, zoom, full screen
+  const bar=el('div','bar'),st=el('div','stage'),pad=el('div','pad'),fit=el('div','fit'),pc=el('output');st.tabIndex=0;st.setAttribute('role','group');st.setAttribute('aria-label','Family tree');
+  pad.append(fit);st.append(pad);m.append(bar,st);let z=1,tr;
+  const set=(n,cx=st.clientWidth/2,cy=st.clientHeight/2)=>{n=Math.min(2,Math.max(.1,n));const f=fit.getBoundingClientRect(),s=st.getBoundingClientRect(),px=(s.left+cx-f.left)/z,py=(s.top+cy-f.top)/z;z=n;
+    tr.style.transform=`scale(${z})`;fit.style.width=tr.offsetWidth*z+'px';fit.style.height=tr.offsetHeight*z+'px';pc.textContent=Math.round(z*100)+'%';
+    const g=fit.getBoundingClientRect();st.scrollLeft+=g.left+px*z-(s.left+cx);st.scrollTop+=g.top+py*z-(s.top+cy)};
+  const best=()=>Math.min(1.25,(st.clientWidth-44)/tr.offsetWidth,(st.clientHeight-44)/tr.offsetHeight);
+  const center=e=>{const a=e.getBoundingClientRect(),s=st.getBoundingClientRect();st.scrollLeft+=a.left+a.width/2-s.left-s.width/2;st.scrollTop+=a.top+a.height/2-s.top-s.height/2};
+  const start=()=>{const big=document.body.classList.contains('big');st.style.height='';const b=best(),w=b>=.8;set(w?b:.9);if(!big)st.style.height=Math.min(st.offsetHeight,Math.max(260,tr.offsetHeight*z+60))+'px';const h=tr.querySelector('.head');if(!w&&h)center(h)};
+  const btn=(t,l,f)=>{const b=el('button',0,t);if(l)b.setAttribute('aria-label',l);b.onclick=f;bar.append(b);return b};
+  btn('−','Zoom out',()=>set(z/1.2));bar.append(pc);btn('+','Zoom in',()=>set(z*1.2));btn('Whole tree','',()=>set(best()));
+  const full=btn('Full screen','',()=>{const on=!document.body.classList.contains('big');big(on);if(on)document.documentElement.requestFullscreen?.().catch(()=>{});else if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})});
+  const big=on=>{document.body.classList.toggle('big',on);full.textContent=on?'Leave full screen':'Full screen';requestAnimationFrame(start)};
+  btn(down?'Turn: left to right':'Turn: top to bottom','',()=>{down=!down;try{localStorage.setItem('layout',down?'down':'across')}catch(e){}const b=document.body.classList.contains('big');show(cur);if(b)view.big(true)});
+  const f=el('div','sift');f.setAttribute('role','group');f.setAttribute('aria-label','Show');bar.prepend(f);const house=ALL.filter(p=>FULL.has(p.id)||p.lead&&(cur.houses.includes(p.house)||cur.births.includes(p.birth)&&p.tie==='relation unknown'));
+  for(const k in KIND){const b=el('button',k);b.append(el('u',0,KIND[k][0]),`${KIND[k][1]} ${here.filter(p=>kind(p)===k).length}`);b.setAttribute('aria-pressed',on[k]);b.title=on[k]?'Click to hide them':'Click to show them';
+    b.onclick=()=>{on[k]=!on[k];const w=document.body.classList.contains('big');show(cur);if(w)view.big(true);document.querySelector('.sift .'+k).focus()};f.append(b)}
+  const sel=el('select'),able=p=>p.lead==='leads'||p.lead==='reserve';sel.id='army';sel.setAttribute('aria-label','Who leads armies');[['','Armies: everyone'],['able','⚔\uFE0E Leads or in reserve'],...Object.entries(LEAD)].forEach(([k,n])=>{const o=el('option',0,k?`${n} (${house.filter(p=>k==='able'?able(p):p.lead===k).length})`:n);o.value=k;sel.append(o)});sel.value=army;
+  sel.onchange=()=>{army=sel.value;const w=document.body.classList.contains('big');show(cur);if(w)view.big(true);$('army').focus()};f.after(sel);
+  bar.append(el('span',0,'Click a colour to hide or show those people. Drag to move around. Ctrl and the mouse wheel zooms.'));
+  st.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const s=st.getBoundingClientRect();set(z*Math.exp(-Math.max(-60,Math.min(60,e.deltaY))/300),e.clientX-s.left,e.clientY-s.top)},{passive:false});
+  let d=null,moved=false;st.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;d=[e.clientX,e.clientY,st.scrollLeft,st.scrollTop];moved=false});
+  st.addEventListener('pointermove',e=>{if(!d)return;if(!(e.buttons&1)){d=null;st.classList.remove('drag');return}const x=e.clientX-d[0],y=e.clientY-d[1];if(!moved&&Math.hypot(x,y)<5)return;if(!moved){moved=true;st.classList.add('drag');st.setPointerCapture(e.pointerId)}st.scrollLeft=d[2]-x;st.scrollTop=d[3]-y});
+  const end=()=>{d=null;st.classList.remove('drag')};st.addEventListener('pointerup',end);st.addEventListener('pointercancel',end);
+  st.addEventListener('click',e=>{if(moved){e.stopPropagation();e.preventDefault();moved=false}},true);
+  return view={box:fit,big,start,center,holds:e=>st.contains(e),ready:()=>{tr=fit.firstChild;start()}}}
+function show(t){cur=t;info();document.body.classList.remove('big');const m=$('main');FULL=nodes(t);const N=sift(FULL);m.textContent='';
+  for(const k of['ground','on','line'])document.documentElement.style.setProperty('--'+k,t[k]);
+  [...$('tabs').children].forEach(b=>b.setAttribute('aria-current',b.dataset.k===t.key));$('pick').value=t.key;
+  $('name').textContent=t.name;
+  const here=ALL.filter(p=>FULL.has(p.id)||t.births.includes(p.birth)&&p.tie==='relation unknown'),living=here.filter(alive),grown=living.filter(p=>born(p)&&START-born(p)>=16);
+  $('facts').textContent=`${t.region}. ${t.lord?`Lives in ${t.seat}, sworn to House ${t.lord}`:'Seat: '+t.seat}. ${here.length} born into the family are listed, ${living.length} of them alive at the start ${grown.length===living.length?'and all of them adults':grown.length?`and ${grown.length} of those are adults`:'but none of them adults yet'}. `;const lead=ALL.filter(p=>p.head&&t.houses.includes(p.house));lead.forEach(p=>{const b=el('button',0,'Go to '+short(p.name));b.onclick=()=>open(p.id);$('facts').append(b,' ')});
+  const list=ALL.filter(p=>N.has(p.id)),spouseOf=p=>(p.spouses||'').split(' ').some(s=>FULL.has(s));
+  const roots=list.filter(p=>!N.has(p.father)&&!N.has(p.mother)&&!(p.link&&spouseOf(p)));
+  const box=c=>{const s=el('div','scroll');s.tabIndex=0;s.setAttribute('role','group');s.setAttribute('aria-label',c);m.append(s);return s};
+  const n=p=>kids(p).length;
+  roots.filter(p=>!p.link).sort((a,b)=>n(b)-n(a)).forEach((p,i)=>{if(i)return draw(box('Family tree from '+p.name),p,N);const v=stage(m,here);draw(v.box,p,N);v.ready()});if(!m.firstChild){stage(m,here);m.lastChild.remove();m.append(el('p','none','Nobody in this family matches. Turn a filter back on.'))}
+  const L=roots.filter(p=>p.link);
+  if(L.length){const x=el('section','x');x.style.paddingBottom=0;x.append(el('h2',0,'Kin whose exact link is not known'),el('p',0,'Our sources say they are related, but not how. The dotted line says what is hinted.'));m.append(x);
+    L.forEach(p=>{const b=box('Family of '+p.name),h=el('div','hint');h.append(el('span',0,p.link.split(': ').slice(1).join(': ').replace(/^./,c=>c.toUpperCase())),el('i'));const f=el('div');f.style.cssText='display:flex;align-items:center;width:max-content';f.append(h);b.append(f);const d=el('div');f.append(d);draw(d,p,N);if(down){f.style.alignItems='flex-start';const o=d.querySelector('.p').offsetLeft;h.lastChild.style.cssText=`width:${40+o}px;margin-right:${-o}px;flex:none`}})}
+  const group=(title,text,ps)=>{ps=ps.filter(seen);if(!ps.length)return;const x=el('section','x'),r=el('div','row');x.append(el('h2',0,title),el('p',0,text),r);ps.forEach(p=>r.append(card(p)));m.append(x)};
+  group('Relation unknown','They carry the family name, but nothing says how they fit in.',ALL.filter(p=>p.tie==='relation unknown'&&t.births.includes(p.birth)));
+  group('Household and followers','Not family, but living with them or serving them at the start.',ALL.filter(p=>!FULL.has(p.id)&&!(p.tie==='relation unknown'&&t.births.includes(p.birth))&&(p.tie==='household'&&t.houses.includes(p.house)||t.houses.includes(p.also)&&!p.spouses)))}
+function info(id){const a=$('info');document.querySelectorAll('.p.on').forEach(e=>e.classList.remove('on'));if(!id){a.hidden=true;return}
+  const p=P[id];document.querySelectorAll(`[data-id="${id}"]`).forEach(e=>e.classList.add('on'));a.textContent='';a.hidden=false;a.scrollTop=0;
+  const x=el('button','close','×');x.setAttribute('aria-label','Close');x.onclick=()=>info();const d=el('dl');
+  const row=(k,...v)=>{v=v.filter(y=>y!=null&&y!=='');if(!v.length)return;const e=el('dd');v.forEach(y=>e.append(y));d.append(el('dt',0,k),e)};
+  const people=l=>l.flatMap((i,n)=>n?[', ',go(i)]:[go(i)]);
+  a.append(x,el('h2',0,p.name),el('div',0,p.role?p.role[0].toUpperCase()+p.role.slice(1):''));
+  row('At start',life(p)+(p.where?'. '+p.where[0].toUpperCase()+p.where.slice(1):''));
+  row('Born',p.born?`${about(p)?'about ':''}${p.born}`+(p.born_basis==='our estimate'?', our estimate':p.born_note?` (sources: ${p.born_note})`:''):p.born_note||'not known');
+  if(p.lead)row('Armies',LEAD[p.lead]+(p.lead_why?': '+p.lead_why:''));
+  if(p.died)row('Died',p.died);
+  row('House',p.house&&p.house!==p.birth?`${p.house}${p.birth?', born '+p.birth:''}`:p.birth||'none');
+  row('Father',p.father?go(p.father):'not known');row('Mother',p.mother?go(p.mother):'not known');
+  row('Married to',...people((p.spouses||'').split(' ').filter(Boolean)));row('Children',...people(kids(p).sort(byBirth).map(k=>k.id)));
+  if(p.link)row('Hinted link',p.link.split(': ').slice(1).join(': '));row('Note',p.note&&p.note[0].toUpperCase()+p.note.slice(1));
+  row('Source',{books:'the books',show:'the show only',ours:'made up by us',telltale:'the Telltale game only'}[p.source]+(p.checked==='memory'?', from memory and still to be looked up':p.source==='books'?', looked up on A Wiki of Ice and Fire':''));
+  a.append(d)}
+const home=p=>T.find(t=>t.births.includes(p.birth))||T.find(t=>t.houses.includes(p.house)||t.houses.includes(p.also))||T.find(t=>{const N=nodes(t);return(p.spouses||'').split(' ').some(s=>N.has(s))||kids(p).some(k=>N.has(k.id))||N.has(p.father)||N.has(p.mother)});
+function open(id){if(!seen(P[id])){on[kind(P[id])]=true;show(cur)}const at=()=>document.querySelector(`main [data-id="${id}"]`);if(!at()){const t=home(P[id]);if(t&&t!==cur){show(t);history.replaceState(null,'','#'+t.key)}}const e=at();if(e&&view.holds(e))view.center(e);if(e&&!document.body.classList.contains('big'))(view.holds(e)?e.closest('.stage'):e).scrollIntoView({block:'nearest',inline:'nearest'});info(id)}
+const route=()=>show(T.find(t=>'#'+t.key===location.hash)||T[0]);
+$('q').oninput=e=>{const v=e.target.value.trim().toLowerCase(),h=$('hits');h.textContent='';h.hidden=!v;if(!v)return;
+  const r=ALL.filter(p=>p.name.toLowerCase().includes(v)&&home(p)).slice(0,8);if(!r.length)h.append(el('p',0,'Nobody by that name on the trees drawn so far.'));
+  r.forEach(p=>{const b=el('button',0,p.name+(p.role?', '+p.role:''));b.onclick=()=>{h.hidden=true;e.target.value='';open(p.id)};h.append(b)})};
+addEventListener('keydown',e=>{if(e.key==='Escape'){if($('info').hidden&&$('hits').hidden&&document.body.classList.contains('big'))view.big(false);info();$('hits').hidden=true}});
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&document.body.classList.contains('big'))view.big(false)});
+Promise.all(['houses.json','people.json'].map(u=>fetch(u).then(r=>r.json()))).then(async([t,p])=>{T=t;ALL=p;p.forEach(x=>P[x.id]=x);
+  T.filter(t=>t.great).forEach(t=>{const b=el('button',0,t.name.replace('House ',''));b.dataset.k=t.key;b.onclick=()=>{location.hash=t.key;if(cur!==t)show(t)};$('tabs').append(b)});
+  const R={};T.forEach(t=>{const g=R[t.region]||(R[t.region]=el('optgroup'));g.label=t.region;const o=el('option',0,t.name);o.value=t.key;g.append(o)});$('pick').append(...Object.values(R));$('pick').onchange=e=>{location.hash=e.target.value};
+  try{await Promise.race([Promise.all(['400','500','700'].map(w=>document.fonts.load(w+' 16px "Alegreya Sans"')).concat(document.fonts.load('700 40px Alegreya'))),new Promise(r=>setTimeout(r,1500))])}catch(e){}
+  route();addEventListener('hashchange',()=>{if('#'+cur.key!==location.hash)route()})}).catch(e=>{$('name').textContent='The trees could not be loaded';$('facts').textContent='Reload the page to try again.'});
+}
+</script></body></html>

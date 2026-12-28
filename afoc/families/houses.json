@@ -1,0 +1,3715 @@
+[
+ {
+  "key": "stark",
+  "name": "House Stark",
+  "region": "The North",
+  "seat": "Winterfell",
+  "houses": [
+   "Stark"
+  ],
+  "births": [
+   "Stark"
+  ],
+  "ground": "#56626d",
+  "on": "#ffffff",
+  "line": "#7d8a96",
+  "great": true
+ },
+ {
+  "key": "flint-of-flints-finger",
+  "name": "Flint of Flint's Finger",
+  "region": "The North",
+  "seat": "Flint's Finger",
+  "lord": "",
+  "houses": [
+   "Flint of Flint's Finger"
+  ],
+  "births": [
+   "Flint of Flint's Finger"
+  ],
+  "ground": "#77838c",
+  "on": "#14120f",
+  "line": "#77838c"
+ },
+ {
+  "key": "flint-of-widows-watch",
+  "name": "Flint of Widow's Watch",
+  "region": "The North",
+  "seat": "Widow's Watch",
+  "lord": "",
+  "houses": [
+   "Flint of Widow's Watch"
+  ],
+  "births": [
+   "Flint of Widow's Watch"
+  ],
+  "ground": "#3e6fa3",
+  "on": "#ffffff",
+  "line": "#3e6fa3"
+ },
+ {
+  "key": "bolton",
+  "name": "House Bolton",
+  "region": "The North",
+  "seat": "The Dreadfort",
+  "lord": "",
+  "houses": [
+   "Bolton"
+  ],
+  "births": [
+   "Bolton"
+  ],
+  "ground": "#d79aa4",
+  "on": "#14120f",
+  "line": "#af7d85"
+ },
+ {
+  "key": "branch",
+  "name": "House Branch",
+  "region": "The North",
+  "seat": "Village of House Branch",
+  "lord": "Glover",
+  "houses": [
+   "Branch"
+  ],
+  "births": [
+   "Branch"
+  ],
+  "ground": "#6d7780",
+  "on": "#ffffff",
+  "line": "#6d7780"
+ },
+ {
+  "key": "cassel",
+  "name": "House Cassel",
+  "region": "The North",
+  "seat": "Village of House Cassel",
+  "lord": "Cerwyn",
+  "houses": [
+   "Cassel"
+  ],
+  "births": [
+   "Cassel"
+  ],
+  "ground": "#8a8f96",
+  "on": "#14120f",
+  "line": "#8a8f96"
+ },
+ {
+  "key": "cerwyn",
+  "name": "House Cerwyn",
+  "region": "The North",
+  "seat": "Cerwyn",
+  "lord": "",
+  "houses": [
+   "Cerwyn"
+  ],
+  "births": [
+   "Cerwyn"
+  ],
+  "ground": "#33363b",
+  "on": "#ffffff",
+  "line": "#595c61"
+ },
+ {
+  "key": "condon",
+  "name": "House Condon",
+  "region": "The North",
+  "seat": "Village of House Condon",
+  "lord": "Cerwyn",
+  "houses": [
+   "Condon"
+  ],
+  "births": [
+   "Condon"
+  ],
+  "ground": "#6d7780",
+  "on": "#ffffff",
+  "line": "#6d7780"
+ },
+ {
+  "key": "dustin",
+  "name": "House Dustin",
+  "region": "The North",
+  "seat": "Barrowtown",
+  "lord": "",
+  "houses": [
+   "Dustin"
+  ],
+  "births": [
+   "Dustin"
+  ],
+  "ground": "#d9a81e",
+  "on": "#14120f",
+  "line": "#b08818"
+ },
+ {
+  "key": "flint-of-the-mountains",
+  "name": "House Flint of the mountains",
+  "region": "The North",
+  "seat": "Breakstone Hill",
+  "lord": "",
+  "houses": [
+   "Flint of the mountains"
+  ],
+  "births": [
+   "Flint of the mountains"
+  ],
+  "ground": "#8d8f93",
+  "on": "#14120f",
+  "line": "#8d8f93"
+ },
+ {
+  "key": "forrester",
+  "name": "House Forrester",
+  "region": "The North",
+  "seat": "Village of House Forrester",
+  "lord": "Whitehill",
+  "houses": [
+   "Forrester"
+  ],
+  "births": [
+   "Forrester"
+  ],
+  "ground": "#33402f",
+  "on": "#ffffff",
+  "line": "#596457"
+ },
+ {
+  "key": "glover",
+  "name": "House Glover",
+  "region": "The North",
+  "seat": "Deepwood Motte",
+  "lord": "",
+  "houses": [
+   "Glover"
+  ],
+  "births": [
+   "Glover"
+  ],
+  "ground": "#b3262a",
+  "on": "#ffffff",
+  "line": "#b3262a"
+ },
+ {
+  "key": "hornwood",
+  "name": "House Hornwood",
+  "region": "The North",
+  "seat": "Hornwood",
+  "lord": "",
+  "houses": [
+   "Hornwood"
+  ],
+  "births": [
+   "Hornwood"
+  ],
+  "ground": "#c9732b",
+  "on": "#14120f",
+  "line": "#c9732b"
+ },
+ {
+  "key": "karstark",
+  "name": "House Karstark",
+  "region": "The North",
+  "seat": "Karhold",
+  "lord": "",
+  "houses": [
+   "Karstark"
+  ],
+  "births": [
+   "Karstark"
+  ],
+  "ground": "#1c1e22",
+  "on": "#ffffff",
+  "line": "#595a5e"
+ },
+ {
+  "key": "liddle",
+  "name": "House Liddle",
+  "region": "The North",
+  "seat": "Village of House Liddle",
+  "lord": "Flint of the mountains",
+  "houses": [
+   "Liddle"
+  ],
+  "births": [
+   "Liddle"
+  ],
+  "ground": "#5d7f4c",
+  "on": "#ffffff",
+  "line": "#5d7f4c"
+ },
+ {
+  "key": "locke",
+  "name": "House Locke",
+  "region": "The North",
+  "seat": "Oldcastle",
+  "lord": "",
+  "houses": [
+   "Locke"
+  ],
+  "births": [
+   "Locke"
+  ],
+  "ground": "#6b3fa0",
+  "on": "#ffffff",
+  "line": "#6b3fa0"
+ },
+ {
+  "key": "magnar",
+  "name": "House Magnar",
+  "region": "The North",
+  "seat": "Kingshouse",
+  "lord": "",
+  "houses": [
+   "Magnar"
+  ],
+  "births": [
+   "Magnar"
+  ],
+  "ground": "#4a5d52",
+  "on": "#ffffff",
+  "line": "#4a5d52"
+ },
+ {
+  "key": "manderly",
+  "name": "House Manderly",
+  "region": "The North",
+  "seat": "White Harbor",
+  "lord": "",
+  "houses": [
+   "Manderly"
+  ],
+  "births": [
+   "Manderly"
+  ],
+  "ground": "#2a8f8c",
+  "on": "#14120f",
+  "line": "#2a8f8c"
+ },
+ {
+  "key": "mollen",
+  "name": "House Mollen",
+  "region": "The North",
+  "seat": "Village of House Mollen",
+  "lord": "Stark",
+  "houses": [
+   "Mollen"
+  ],
+  "births": [
+   "Mollen"
+  ],
+  "ground": "#6d7780",
+  "on": "#ffffff",
+  "line": "#6d7780"
+ },
+ {
+  "key": "mormont",
+  "name": "House Mormont",
+  "region": "The North",
+  "seat": "Mormont Keep",
+  "lord": "",
+  "houses": [
+   "Mormont"
+  ],
+  "births": [
+   "Mormont"
+  ],
+  "ground": "#2f5d3a",
+  "on": "#ffffff",
+  "line": "#446d4e"
+ },
+ {
+  "key": "norrey",
+  "name": "House Norrey",
+  "region": "The North",
+  "seat": "Village of House Norrey",
+  "lord": "Flint of the mountains",
+  "houses": [
+   "Norrey"
+  ],
+  "births": [
+   "Norrey"
+  ],
+  "ground": "#4f8a4a",
+  "on": "#14120f",
+  "line": "#4f8a4a"
+ },
+ {
+  "key": "poole",
+  "name": "House Poole",
+  "region": "The North",
+  "seat": "Village of House Poole",
+  "lord": "Stark",
+  "houses": [
+   "Poole"
+  ],
+  "births": [
+   "Poole"
+  ],
+  "ground": "#6d7780",
+  "on": "#ffffff",
+  "line": "#6d7780"
+ },
+ {
+  "key": "reed",
+  "name": "House Reed",
+  "region": "The North",
+  "seat": "Greywater Watch",
+  "lord": "",
+  "houses": [
+   "Reed"
+  ],
+  "births": [
+   "Reed"
+  ],
+  "ground": "#6f7f6a",
+  "on": "#ffffff",
+  "line": "#6f7f6a"
+ },
+ {
+  "key": "ryswell",
+  "name": "House Ryswell",
+  "region": "The North",
+  "seat": "Ryswell Hall",
+  "lord": "",
+  "houses": [
+   "Ryswell"
+  ],
+  "births": [
+   "Ryswell"
+  ],
+  "ground": "#8b5a2b",
+  "on": "#ffffff",
+  "line": "#8b5a2b"
+ },
+ {
+  "key": "slate",
+  "name": "House Slate",
+  "region": "The North",
+  "seat": "Blackpool",
+  "lord": "",
+  "houses": [
+   "Slate"
+  ],
+  "births": [
+   "Slate"
+  ],
+  "ground": "#5b6b7a",
+  "on": "#ffffff",
+  "line": "#5b6b7a"
+ },
+ {
+  "key": "stane",
+  "name": "House Stane",
+  "region": "The North",
+  "seat": "Driftwood Hall",
+  "lord": "",
+  "houses": [
+   "Stane"
+  ],
+  "births": [
+   "Stane"
+  ],
+  "ground": "#a8cfa0",
+  "on": "#14120f",
+  "line": "#7a9675"
+ },
+ {
+  "key": "stout",
+  "name": "House Stout",
+  "region": "The North",
+  "seat": "Goldgrass",
+  "lord": "Dustin",
+  "houses": [
+   "Stout"
+  ],
+  "births": [
+   "Stout"
+  ],
+  "ground": "#6d7780",
+  "on": "#ffffff",
+  "line": "#6d7780"
+ },
+ {
+  "key": "tallhart",
+  "name": "House Tallhart",
+  "region": "The North",
+  "seat": "Torrhen's Square",
+  "lord": "",
+  "houses": [
+   "Tallhart"
+  ],
+  "births": [
+   "Tallhart"
+  ],
+  "ground": "#7a5a32",
+  "on": "#ffffff",
+  "line": "#7a5a32"
+ },
+ {
+  "key": "umber",
+  "name": "House Umber",
+  "region": "The North",
+  "seat": "Last Hearth",
+  "lord": "",
+  "houses": [
+   "Umber"
+  ],
+  "births": [
+   "Umber"
+  ],
+  "ground": "#7c1f1f",
+  "on": "#ffffff",
+  "line": "#954949"
+ },
+ {
+  "key": "whitehill",
+  "name": "House Whitehill",
+  "region": "The North",
+  "seat": "Highpoint",
+  "lord": "",
+  "houses": [
+   "Whitehill"
+  ],
+  "births": [
+   "Whitehill"
+  ],
+  "ground": "#e6e1d2",
+  "on": "#14120f",
+  "line": "#87857c"
+ },
+ {
+  "key": "woods",
+  "name": "House Woods",
+  "region": "The North",
+  "seat": "Village of House Woods",
+  "lord": "Glover",
+  "houses": [
+   "Woods"
+  ],
+  "births": [
+   "Woods"
+  ],
+  "ground": "#6d7780",
+  "on": "#ffffff",
+  "line": "#6d7780"
+ },
+ {
+  "key": "woolfield",
+  "name": "House Woolfield",
+  "region": "The North",
+  "seat": "Ramsgate",
+  "lord": "",
+  "houses": [
+   "Woolfield"
+  ],
+  "births": [
+   "Woolfield"
+  ],
+  "ground": "#6d4a8c",
+  "on": "#ffffff",
+  "line": "#6d4a8c"
+ },
+ {
+  "key": "wull",
+  "name": "House Wull",
+  "region": "The North",
+  "seat": "Village of House Wull",
+  "lord": "Whitehill",
+  "houses": [
+   "Wull"
+  ],
+  "births": [
+   "Wull"
+  ],
+  "ground": "#3b7fc0",
+  "on": "#14120f",
+  "line": "#3b7fc0"
+ },
+ {
+  "key": "tully",
+  "name": "House Tully",
+  "region": "The Riverlands",
+  "seat": "Riverrun",
+  "houses": [
+   "Tully"
+  ],
+  "births": [
+   "Tully"
+  ],
+  "ground": "#1d4a86",
+  "on": "#ffffff",
+  "line": "#c0303a",
+  "great": true
+ },
+ {
+  "key": "blackwood",
+  "name": "House Blackwood",
+  "region": "The Riverlands",
+  "seat": "Raventree Hall",
+  "lord": "",
+  "houses": [
+   "Blackwood"
+  ],
+  "births": [
+   "Blackwood"
+  ],
+  "ground": "#8c1f24",
+  "on": "#ffffff",
+  "line": "#98353a"
+ },
+ {
+  "key": "bracken",
+  "name": "House Bracken",
+  "region": "The Riverlands",
+  "seat": "Stone Hedge",
+  "lord": "",
+  "houses": [
+   "Bracken"
+  ],
+  "births": [
+   "Bracken"
+  ],
+  "ground": "#8a4b1f",
+  "on": "#ffffff",
+  "line": "#8a4b1f"
+ },
+ {
+  "key": "charlton",
+  "name": "House Charlton",
+  "region": "The Riverlands",
+  "seat": "Charlton Hill",
+  "lord": "Mallister",
+  "houses": [
+   "Charlton"
+  ],
+  "births": [
+   "Charlton"
+  ],
+  "ground": "#2f6c94",
+  "on": "#ffffff",
+  "line": "#2f6c94"
+ },
+ {
+  "key": "cox",
+  "name": "House Cox",
+  "region": "The Riverlands",
+  "seat": "Saltpans",
+  "lord": "Mooton",
+  "houses": [
+   "Cox"
+  ],
+  "births": [
+   "Cox"
+  ],
+  "ground": "#2f6c94",
+  "on": "#ffffff",
+  "line": "#2f6c94"
+ },
+ {
+  "key": "darry",
+  "name": "House Darry",
+  "region": "The Riverlands",
+  "seat": "Darry",
+  "lord": "",
+  "houses": [
+   "Darry"
+  ],
+  "births": [
+   "Darry"
+  ],
+  "ground": "#6b4423",
+  "on": "#ffffff",
+  "line": "#7a5739"
+ },
+ {
+  "key": "frey",
+  "name": "House Frey",
+  "region": "The Riverlands",
+  "seat": "The Twins",
+  "lord": "",
+  "houses": [
+   "Frey"
+  ],
+  "births": [
+   "Frey"
+  ],
+  "ground": "#6e7f94",
+  "on": "#14120f",
+  "line": "#6e7f94"
+ },
+ {
+  "key": "goodbrook",
+  "name": "House Goodbrook",
+  "region": "The Riverlands",
+  "seat": "Village of House Goodbrook",
+  "lord": "Whent",
+  "houses": [
+   "Goodbrook"
+  ],
+  "births": [
+   "Goodbrook"
+  ],
+  "ground": "#2f6c94",
+  "on": "#ffffff",
+  "line": "#2f6c94"
+ },
+ {
+  "key": "grell",
+  "name": "House Grell",
+  "region": "The Riverlands",
+  "seat": "Village of House Grell",
+  "lord": "Vance of Wayfarer's Rest",
+  "houses": [
+   "Grell"
+  ],
+  "births": [
+   "Grell"
+  ],
+  "ground": "#2f6c94",
+  "on": "#ffffff",
+  "line": "#2f6c94"
+ },
+ {
+  "key": "haigh",
+  "name": "House Haigh",
+  "region": "The Riverlands",
+  "seat": "Haigh's Cove",
+  "lord": "Frey",
+  "houses": [
+   "Haigh"
+  ],
+  "births": [
+   "Haigh"
+  ],
+  "ground": "#2f6c94",
+  "on": "#ffffff",
+  "line": "#2f6c94"
+ },
+ {
+  "key": "lychester",
+  "name": "House Lychester",
+  "region": "The Riverlands",
+  "seat": "Lychester",
+  "lord": "Whent",
+  "houses": [
+   "Lychester"
+  ],
+  "births": [
+   "Lychester"
+  ],
+  "ground": "#2f6c94",
+  "on": "#ffffff",
+  "line": "#2f6c94"
+ },
+ {
+  "key": "mallister",
+  "name": "House Mallister",
+  "region": "The Riverlands",
+  "seat": "Seagard",
+  "lord": "",
+  "houses": [
+   "Mallister"
+  ],
+  "births": [
+   "Mallister"
+  ],
+  "ground": "#5a3f86",
+  "on": "#ffffff",
+  "line": "#6a5292"
+ },
+ {
+  "key": "mooton",
+  "name": "House Mooton",
+  "region": "The Riverlands",
+  "seat": "Maidenpool",
+  "lord": "",
+  "houses": [
+   "Mooton"
+  ],
+  "births": [
+   "Mooton"
+  ],
+  "ground": "#b0453a",
+  "on": "#ffffff",
+  "line": "#b0453a"
+ },
+ {
+  "key": "paege",
+  "name": "House Paege",
+  "region": "The Riverlands",
+  "seat": "Village of House Paege",
+  "lord": "Bracken",
+  "houses": [
+   "Paege"
+  ],
+  "births": [
+   "Paege"
+  ],
+  "ground": "#2f6c94",
+  "on": "#ffffff",
+  "line": "#2f6c94"
+ },
+ {
+  "key": "piper",
+  "name": "House Piper",
+  "region": "The Riverlands",
+  "seat": "Pinkmaiden",
+  "lord": "",
+  "houses": [
+   "Piper"
+  ],
+  "births": [
+   "Piper"
+  ],
+  "ground": "#3a6fb0",
+  "on": "#ffffff",
+  "line": "#3a6fb0"
+ },
+ {
+  "key": "roote",
+  "name": "House Roote",
+  "region": "The Riverlands",
+  "seat": "Harroway's Town",
+  "lord": "",
+  "houses": [
+   "Roote"
+  ],
+  "births": [
+   "Roote"
+  ],
+  "ground": "#3f7f86",
+  "on": "#ffffff",
+  "line": "#3f7f86"
+ },
+ {
+  "key": "ryger",
+  "name": "House Ryger",
+  "region": "The Riverlands",
+  "seat": "Willow Wood",
+  "lord": "Tully",
+  "houses": [
+   "Ryger"
+  ],
+  "births": [
+   "Ryger"
+  ],
+  "ground": "#2f6c94",
+  "on": "#ffffff",
+  "line": "#2f6c94"
+ },
+ {
+  "key": "smallwood",
+  "name": "House Smallwood",
+  "region": "The Riverlands",
+  "seat": "Acorn Hall",
+  "lord": "",
+  "houses": [
+   "Smallwood"
+  ],
+  "births": [
+   "Smallwood"
+  ],
+  "ground": "#5f7a3a",
+  "on": "#ffffff",
+  "line": "#5f7a3a"
+ },
+ {
+  "key": "vance-of-atranta",
+  "name": "House Vance of Atranta",
+  "region": "The Riverlands",
+  "seat": "Atranta",
+  "lord": "",
+  "houses": [
+   "Vance of Atranta"
+  ],
+  "births": [
+   "Vance of Atranta"
+  ],
+  "ground": "#2d5e8e",
+  "on": "#ffffff",
+  "line": "#2d5e8e"
+ },
+ {
+  "key": "vypern",
+  "name": "House Vypern",
+  "region": "The Riverlands",
+  "seat": "Vypern's Vale",
+  "lord": "Frey",
+  "houses": [
+   "Vypern"
+  ],
+  "births": [
+   "Vypern"
+  ],
+  "ground": "#2f6c94",
+  "on": "#ffffff",
+  "line": "#2f6c94"
+ },
+ {
+  "key": "wayne",
+  "name": "House Wayne",
+  "region": "The Riverlands",
+  "seat": "Village of House Wayne",
+  "lord": "Vance of Wayfarer's Rest",
+  "houses": [
+   "Wayne"
+  ],
+  "births": [
+   "Wayne"
+  ],
+  "ground": "#2f6c94",
+  "on": "#ffffff",
+  "line": "#2f6c94"
+ },
+ {
+  "key": "whent",
+  "name": "House Whent",
+  "region": "The Riverlands",
+  "seat": "Harrenhal",
+  "lord": "",
+  "houses": [
+   "Whent"
+  ],
+  "births": [
+   "Whent"
+  ],
+  "ground": "#c9a227",
+  "on": "#14120f",
+  "line": "#a38320"
+ },
+ {
+  "key": "vance-of-wayfarers-rest",
+  "name": "Vance of Wayfarer's Rest",
+  "region": "The Riverlands",
+  "seat": "Wayfarer's Rest",
+  "lord": "",
+  "houses": [
+   "Vance of Wayfarer's Rest"
+  ],
+  "births": [
+   "Vance of Wayfarer's Rest"
+  ],
+  "ground": "#26734d",
+  "on": "#ffffff",
+  "line": "#26734d"
+ },
+ {
+  "key": "arryn",
+  "name": "House Arryn",
+  "region": "The Vale",
+  "seat": "The Eyrie",
+  "houses": [
+   "Arryn"
+  ],
+  "births": [
+   "Arryn"
+  ],
+  "ground": "#7fb2e0",
+  "on": "#0c2238",
+  "line": "#3f7fbd",
+  "great": true
+ },
+ {
+  "key": "baelish",
+  "name": "House Baelish",
+  "region": "The Vale",
+  "seat": "Baelish Keep",
+  "lord": "",
+  "houses": [
+   "Baelish"
+  ],
+  "births": [
+   "Baelish"
+  ],
+  "ground": "#5c6e64",
+  "on": "#ffffff",
+  "line": "#5c6e64"
+ },
+ {
+  "key": "belmore",
+  "name": "House Belmore",
+  "region": "The Vale",
+  "seat": "Strongsong",
+  "lord": "",
+  "houses": [
+   "Belmore"
+  ],
+  "births": [
+   "Belmore"
+  ],
+  "ground": "#6a4c93",
+  "on": "#ffffff",
+  "line": "#6a4c93"
+ },
+ {
+  "key": "borrell",
+  "name": "House Borrell",
+  "region": "The Vale",
+  "seat": "Breakwater",
+  "lord": "Sunderland",
+  "houses": [
+   "Borrell"
+  ],
+  "births": [
+   "Borrell"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "coldwater",
+  "name": "House Coldwater",
+  "region": "The Vale",
+  "seat": "Coldwater Burn",
+  "lord": "",
+  "houses": [
+   "Coldwater"
+  ],
+  "births": [
+   "Coldwater"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "corbray",
+  "name": "House Corbray",
+  "region": "The Vale",
+  "seat": "Heart's Home",
+  "lord": "",
+  "houses": [
+   "Corbray"
+  ],
+  "births": [
+   "Corbray"
+  ],
+  "ground": "#2a2a2e",
+  "on": "#ffffff",
+  "line": "#636367"
+ },
+ {
+  "key": "elesham",
+  "name": "House Elesham",
+  "region": "The Vale",
+  "seat": "The Paps",
+  "lord": "",
+  "houses": [
+   "Elesham"
+  ],
+  "births": [
+   "Elesham"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "grafton",
+  "name": "House Grafton",
+  "region": "The Vale",
+  "seat": "Gulltown",
+  "lord": "",
+  "houses": [
+   "Grafton"
+  ],
+  "births": [
+   "Grafton"
+  ],
+  "ground": "#c4742a",
+  "on": "#14120f",
+  "line": "#c4742a"
+ },
+ {
+  "key": "hardyng",
+  "name": "House Hardyng",
+  "region": "The Vale",
+  "seat": "Village of House Hardyng",
+  "lord": "Waynwood",
+  "houses": [
+   "Hardyng"
+  ],
+  "births": [
+   "Hardyng"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "hunter",
+  "name": "House Hunter",
+  "region": "The Vale",
+  "seat": "Longbow Hall",
+  "lord": "",
+  "houses": [
+   "Hunter"
+  ],
+  "births": [
+   "Hunter"
+  ],
+  "ground": "#7a5230",
+  "on": "#ffffff",
+  "line": "#7a5230"
+ },
+ {
+  "key": "longthorpe",
+  "name": "House Longthorpe",
+  "region": "The Vale",
+  "seat": "Village of House Longthorpe",
+  "lord": "Sunderland",
+  "houses": [
+   "Longthorpe"
+  ],
+  "births": [
+   "Longthorpe"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "lynderly",
+  "name": "House Lynderly",
+  "region": "The Vale",
+  "seat": "Snakewood",
+  "lord": "",
+  "houses": [
+   "Lynderly"
+  ],
+  "births": [
+   "Lynderly"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "melcolm",
+  "name": "House Melcolm",
+  "region": "The Vale",
+  "seat": "Old Anchor",
+  "lord": "",
+  "houses": [
+   "Melcolm"
+  ],
+  "births": [
+   "Melcolm"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "moore",
+  "name": "House Moore",
+  "region": "The Vale",
+  "seat": "Village of House Moore",
+  "lord": "Corbray",
+  "houses": [
+   "Moore"
+  ],
+  "births": [
+   "Moore"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "redfort",
+  "name": "House Redfort",
+  "region": "The Vale",
+  "seat": "Redfort",
+  "lord": "",
+  "houses": [
+   "Redfort"
+  ],
+  "births": [
+   "Redfort"
+  ],
+  "ground": "#a8432f",
+  "on": "#ffffff",
+  "line": "#a8432f"
+ },
+ {
+  "key": "royce",
+  "name": "House Royce",
+  "region": "The Vale",
+  "seat": "Runestone",
+  "lord": "",
+  "houses": [
+   "Royce"
+  ],
+  "births": [
+   "Royce"
+  ],
+  "ground": "#8a5a2b",
+  "on": "#ffffff",
+  "line": "#8a5a2b"
+ },
+ {
+  "key": "sunderland",
+  "name": "House Sunderland",
+  "region": "The Vale",
+  "seat": "Sisterton",
+  "lord": "",
+  "houses": [
+   "Sunderland"
+  ],
+  "births": [
+   "Sunderland"
+  ],
+  "ground": "#3a7d8c",
+  "on": "#ffffff",
+  "line": "#3a7d8c"
+ },
+ {
+  "key": "templeton",
+  "name": "House Templeton",
+  "region": "The Vale",
+  "seat": "Nine Stars",
+  "lord": "",
+  "houses": [
+   "Templeton"
+  ],
+  "births": [
+   "Templeton"
+  ],
+  "ground": "#c2a02c",
+  "on": "#14120f",
+  "line": "#af9028"
+ },
+ {
+  "key": "tolett",
+  "name": "House Tolett",
+  "region": "The Vale",
+  "seat": "Village of House Tolett",
+  "lord": "Corbray",
+  "houses": [
+   "Tolett"
+  ],
+  "births": [
+   "Tolett"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "upcliff",
+  "name": "House Upcliff",
+  "region": "The Vale",
+  "seat": "Witch Isle",
+  "lord": "",
+  "houses": [
+   "Upcliff"
+  ],
+  "births": [
+   "Upcliff"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "waxley",
+  "name": "House Waxley",
+  "region": "The Vale",
+  "seat": "Wickenden",
+  "lord": "",
+  "houses": [
+   "Waxley"
+  ],
+  "births": [
+   "Waxley"
+  ],
+  "ground": "#4f86b8",
+  "on": "#14120f",
+  "line": "#4f86b8"
+ },
+ {
+  "key": "waynwood",
+  "name": "House Waynwood",
+  "region": "The Vale",
+  "seat": "Ironoaks",
+  "lord": "",
+  "houses": [
+   "Waynwood"
+  ],
+  "births": [
+   "Waynwood"
+  ],
+  "ground": "#3f6b3f",
+  "on": "#ffffff",
+  "line": "#3f6b3f"
+ },
+ {
+  "key": "greyjoy",
+  "name": "House Greyjoy",
+  "region": "The Iron Islands",
+  "seat": "Pyke",
+  "houses": [
+   "Greyjoy"
+  ],
+  "births": [
+   "Greyjoy"
+  ],
+  "ground": "#17181a",
+  "on": "#f2c230",
+  "line": "#b98d0c",
+  "great": true
+ },
+ {
+  "key": "blacktyde",
+  "name": "House Blacktyde",
+  "region": "The Iron Islands",
+  "seat": "Blacktyde",
+  "lord": "",
+  "houses": [
+   "Blacktyde"
+  ],
+  "births": [
+   "Blacktyde"
+  ],
+  "ground": "#2f5f4a",
+  "on": "#ffffff",
+  "line": "#2f5f4a"
+ },
+ {
+  "key": "botley",
+  "name": "House Botley",
+  "region": "The Iron Islands",
+  "seat": "Lordsport",
+  "lord": "",
+  "houses": [
+   "Botley"
+  ],
+  "births": [
+   "Botley"
+  ],
+  "ground": "#7a8f99",
+  "on": "#14120f",
+  "line": "#7a8f99"
+ },
+ {
+  "key": "drumm",
+  "name": "House Drumm",
+  "region": "The Iron Islands",
+  "seat": "Old Wyk",
+  "lord": "",
+  "houses": [
+   "Drumm"
+  ],
+  "births": [
+   "Drumm"
+  ],
+  "ground": "#a83232",
+  "on": "#ffffff",
+  "line": "#a83232"
+ },
+ {
+  "key": "farwynd-of-sealskin-point",
+  "name": "House Farwynd of Sealskin Point",
+  "region": "The Iron Islands",
+  "seat": "Sealskin Point",
+  "lord": "Drumm",
+  "houses": [
+   "Farwynd of Sealskin Point"
+  ],
+  "births": [
+   "Farwynd of Sealskin Point"
+  ],
+  "ground": "#3b4048",
+  "on": "#ffffff",
+  "line": "#61646a"
+ },
+ {
+  "key": "farwynd-of-the-lonely-light",
+  "name": "House Farwynd of the Lonely Light",
+  "region": "The Iron Islands",
+  "seat": "Lonely Light",
+  "lord": "",
+  "houses": [
+   "Farwynd of the Lonely Light"
+  ],
+  "births": [
+   "Farwynd of the Lonely Light"
+  ],
+  "ground": "#3b4048",
+  "on": "#ffffff",
+  "line": "#61646a"
+ },
+ {
+  "key": "goodbrother",
+  "name": "House Goodbrother",
+  "region": "The Iron Islands",
+  "seat": "Hammerhorn",
+  "lord": "",
+  "houses": [
+   "Goodbrother"
+  ],
+  "births": [
+   "Goodbrother"
+  ],
+  "ground": "#a3352a",
+  "on": "#ffffff",
+  "line": "#a3352a"
+ },
+ {
+  "key": "harlaw",
+  "name": "House Harlaw",
+  "region": "The Iron Islands",
+  "seat": "Ten Towers",
+  "lord": "",
+  "houses": [
+   "Harlaw"
+  ],
+  "births": [
+   "Harlaw"
+  ],
+  "ground": "#5a5f66",
+  "on": "#ffffff",
+  "line": "#5a5f66"
+ },
+ {
+  "key": "merlyn",
+  "name": "House Merlyn",
+  "region": "The Iron Islands",
+  "seat": "Pebbleton",
+  "lord": "",
+  "houses": [
+   "Merlyn"
+  ],
+  "births": [
+   "Merlyn"
+  ],
+  "ground": "#3b4048",
+  "on": "#ffffff",
+  "line": "#61646a"
+ },
+ {
+  "key": "orkwood",
+  "name": "House Orkwood",
+  "region": "The Iron Islands",
+  "seat": "Orkwood",
+  "lord": "",
+  "houses": [
+   "Orkwood"
+  ],
+  "births": [
+   "Orkwood"
+  ],
+  "ground": "#3b4048",
+  "on": "#ffffff",
+  "line": "#61646a"
+ },
+ {
+  "key": "saltcliffe",
+  "name": "House Saltcliffe",
+  "region": "The Iron Islands",
+  "seat": "Saltcliffe",
+  "lord": "",
+  "houses": [
+   "Saltcliffe"
+  ],
+  "births": [
+   "Saltcliffe"
+  ],
+  "ground": "#3b4048",
+  "on": "#ffffff",
+  "line": "#61646a"
+ },
+ {
+  "key": "volmark",
+  "name": "House Volmark",
+  "region": "The Iron Islands",
+  "seat": "Volmark",
+  "lord": "Harlaw",
+  "houses": [
+   "Volmark"
+  ],
+  "births": [
+   "Volmark"
+  ],
+  "ground": "#3b4048",
+  "on": "#ffffff",
+  "line": "#61646a"
+ },
+ {
+  "key": "lannister",
+  "name": "House Lannister",
+  "region": "The Westerlands",
+  "seat": "Casterly Rock",
+  "houses": [
+   "Lannister"
+  ],
+  "births": [
+   "Lannister"
+  ],
+  "ground": "#97161d",
+  "on": "#ffd873",
+  "line": "#c4363d",
+  "great": true
+ },
+ {
+  "key": "banefort",
+  "name": "House Banefort",
+  "region": "The Westerlands",
+  "seat": "Banefort",
+  "lord": "",
+  "houses": [
+   "Banefort"
+  ],
+  "births": [
+   "Banefort"
+  ],
+  "ground": "#55585e",
+  "on": "#ffffff",
+  "line": "#55585e"
+ },
+ {
+  "key": "bettley",
+  "name": "House Bettley",
+  "region": "The Westerlands",
+  "seat": "Village of House Bettley",
+  "lord": "Yarwyck",
+  "houses": [
+   "Bettley"
+  ],
+  "births": [
+   "Bettley"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "brax",
+  "name": "House Brax",
+  "region": "The Westerlands",
+  "seat": "Hornvale",
+  "lord": "",
+  "houses": [
+   "Brax"
+  ],
+  "births": [
+   "Brax"
+  ],
+  "ground": "#7b5aa6",
+  "on": "#ffffff",
+  "line": "#7b5aa6"
+ },
+ {
+  "key": "clegane",
+  "name": "House Clegane",
+  "region": "The Westerlands",
+  "seat": "Clegane's Keep",
+  "lord": "",
+  "houses": [
+   "Clegane"
+  ],
+  "births": [
+   "Clegane"
+  ],
+  "ground": "#d8b21c",
+  "on": "#14120f",
+  "line": "#af9016"
+ },
+ {
+  "key": "crakehall",
+  "name": "House Crakehall",
+  "region": "The Westerlands",
+  "seat": "Crakehall",
+  "lord": "",
+  "houses": [
+   "Crakehall"
+  ],
+  "births": [
+   "Crakehall"
+  ],
+  "ground": "#6b4a2b",
+  "on": "#ffffff",
+  "line": "#7a5c40"
+ },
+ {
+  "key": "estren",
+  "name": "House Estren",
+  "region": "The Westerlands",
+  "seat": "Wyndhall",
+  "lord": "Banefort",
+  "houses": [
+   "Estren"
+  ],
+  "births": [
+   "Estren"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "farman",
+  "name": "House Farman",
+  "region": "The Westerlands",
+  "seat": "Faircastle",
+  "lord": "",
+  "houses": [
+   "Farman"
+  ],
+  "births": [
+   "Farman"
+  ],
+  "ground": "#2f5fa0",
+  "on": "#ffffff",
+  "line": "#2f5fa0"
+ },
+ {
+  "key": "greenfield",
+  "name": "House Greenfield",
+  "region": "The Westerlands",
+  "seat": "Greenfield",
+  "lord": "Swyft",
+  "houses": [
+   "Greenfield"
+  ],
+  "births": [
+   "Greenfield"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "hetherspoon",
+  "name": "House Hetherspoon",
+  "region": "The Westerlands",
+  "seat": "Village of House Hetherspoon",
+  "lord": "Lannister of Lannisport",
+  "houses": [
+   "Hetherspoon"
+  ],
+  "births": [
+   "Hetherspoon"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "jast",
+  "name": "House Jast",
+  "region": "The Westerlands",
+  "seat": "Village of House Jast",
+  "lord": "Kenning",
+  "houses": [
+   "Jast"
+  ],
+  "births": [
+   "Jast"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "kenning",
+  "name": "House Kenning",
+  "region": "The Westerlands",
+  "seat": "Kayce",
+  "lord": "",
+  "houses": [
+   "Kenning"
+  ],
+  "births": [
+   "Kenning"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "lannister-of-lannisport",
+  "name": "House Lannister of Lannisport",
+  "region": "The Westerlands",
+  "seat": "Lannisport",
+  "lord": "",
+  "houses": [
+   "Lannister of Lannisport"
+  ],
+  "births": [
+   "Lannister of Lannisport"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "lefford",
+  "name": "House Lefford",
+  "region": "The Westerlands",
+  "seat": "Golden Tooth",
+  "lord": "",
+  "houses": [
+   "Lefford"
+  ],
+  "births": [
+   "Lefford"
+  ],
+  "ground": "#c99a1c",
+  "on": "#14120f",
+  "line": "#b58b19"
+ },
+ {
+  "key": "lorch",
+  "name": "House Lorch",
+  "region": "The Westerlands",
+  "seat": "Village of House Lorch",
+  "lord": "Clegane",
+  "houses": [
+   "Lorch"
+  ],
+  "births": [
+   "Lorch"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "lydden",
+  "name": "House Lydden",
+  "region": "The Westerlands",
+  "seat": "Deep Den",
+  "lord": "",
+  "houses": [
+   "Lydden"
+  ],
+  "births": [
+   "Lydden"
+  ],
+  "ground": "#4a6b2f",
+  "on": "#ffffff",
+  "line": "#4a6b2f"
+ },
+ {
+  "key": "marbrand",
+  "name": "House Marbrand",
+  "region": "The Westerlands",
+  "seat": "Ashemark",
+  "lord": "",
+  "houses": [
+   "Marbrand"
+  ],
+  "births": [
+   "Marbrand"
+  ],
+  "ground": "#c2571a",
+  "on": "#ffffff",
+  "line": "#c2571a"
+ },
+ {
+  "key": "moreland",
+  "name": "House Moreland",
+  "region": "The Westerlands",
+  "seat": "Village of House Moreland",
+  "lord": "Crakehall",
+  "houses": [
+   "Moreland"
+  ],
+  "births": [
+   "Moreland"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "payne",
+  "name": "House Payne",
+  "region": "The Westerlands",
+  "seat": "Village of House Payne",
+  "lord": "Lydden",
+  "houses": [
+   "Payne"
+  ],
+  "births": [
+   "Payne"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "plumm",
+  "name": "House Plumm",
+  "region": "The Westerlands",
+  "seat": "Village of House Plumm",
+  "lord": "Lannister of Lannisport",
+  "houses": [
+   "Plumm"
+  ],
+  "births": [
+   "Plumm"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "prester",
+  "name": "House Prester",
+  "region": "The Westerlands",
+  "seat": "Feastfires",
+  "lord": "",
+  "houses": [
+   "Prester"
+  ],
+  "births": [
+   "Prester"
+  ],
+  "ground": "#a62b2b",
+  "on": "#ffffff",
+  "line": "#a62b2b"
+ },
+ {
+  "key": "ruttiger",
+  "name": "House Ruttiger",
+  "region": "The Westerlands",
+  "seat": "Village of House Ruttiger",
+  "lord": "Brax",
+  "houses": [
+   "Ruttiger"
+  ],
+  "births": [
+   "Ruttiger"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "sarsfield",
+  "name": "House Sarsfield",
+  "region": "The Westerlands",
+  "seat": "Sarsfield",
+  "lord": "",
+  "houses": [
+   "Sarsfield"
+  ],
+  "births": [
+   "Sarsfield"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "serrett",
+  "name": "House Serrett",
+  "region": "The Westerlands",
+  "seat": "Silverhill",
+  "lord": "",
+  "houses": [
+   "Serrett"
+  ],
+  "births": [
+   "Serrett"
+  ],
+  "ground": "#1f7f7a",
+  "on": "#ffffff",
+  "line": "#1f7f7a"
+ },
+ {
+  "key": "stackspear",
+  "name": "House Stackspear",
+  "region": "The Westerlands",
+  "seat": "Village of House Stackspear",
+  "lord": "Westerling",
+  "houses": [
+   "Stackspear"
+  ],
+  "births": [
+   "Stackspear"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "swyft",
+  "name": "House Swyft",
+  "region": "The Westerlands",
+  "seat": "Cornfield",
+  "lord": "",
+  "houses": [
+   "Swyft"
+  ],
+  "births": [
+   "Swyft"
+  ],
+  "ground": "#3b7fbf",
+  "on": "#14120f",
+  "line": "#3b7fbf"
+ },
+ {
+  "key": "vikary",
+  "name": "House Vikary",
+  "region": "The Westerlands",
+  "seat": "Village of House Vikary",
+  "lord": "Lannister",
+  "houses": [
+   "Vikary"
+  ],
+  "births": [
+   "Vikary"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "westerling",
+  "name": "House Westerling",
+  "region": "The Westerlands",
+  "seat": "The Crag",
+  "lord": "",
+  "houses": [
+   "Westerling"
+  ],
+  "births": [
+   "Westerling"
+  ],
+  "ground": "#d8b98a",
+  "on": "#14120f",
+  "line": "#9e8665"
+ },
+ {
+  "key": "yarwyck",
+  "name": "House Yarwyck",
+  "region": "The Westerlands",
+  "seat": "Oxcross",
+  "lord": "",
+  "houses": [
+   "Yarwyck"
+  ],
+  "births": [
+   "Yarwyck"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "yew",
+  "name": "House Yew",
+  "region": "The Westerlands",
+  "seat": "Village of House Yew",
+  "lord": "Crakehall",
+  "houses": [
+   "Yew"
+  ],
+  "births": [
+   "Yew"
+  ],
+  "ground": "#8f2a2e",
+  "on": "#ffffff",
+  "line": "#9a3f43"
+ },
+ {
+  "key": "baratheon",
+  "name": "House Baratheon",
+  "region": "The Crownlands",
+  "seat": "King's Landing for Joffrey, Dragonstone for Stannis",
+  "houses": [
+   "Baratheon of Dragonstone",
+   "The crown"
+  ],
+  "births": [
+   "Baratheon"
+  ],
+  "ground": "#f5c518",
+  "on": "#14120a",
+  "line": "#a98500",
+  "great": true
+ },
+ {
+  "key": "bar-emmon",
+  "name": "House Bar Emmon",
+  "region": "The Crownlands",
+  "seat": "Sharp Point",
+  "lord": "",
+  "houses": [
+   "Bar Emmon"
+  ],
+  "births": [
+   "Bar Emmon"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "blount",
+  "name": "House Blount",
+  "region": "The Crownlands",
+  "seat": "Village of House Blount",
+  "lord": "Stokeworth",
+  "houses": [
+   "Blount"
+  ],
+  "births": [
+   "Blount"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "brune-of-brownhollow",
+  "name": "House Brune of Brownhollow",
+  "region": "The Crownlands",
+  "seat": "Brownhollow",
+  "lord": "Brune of Dyre Den",
+  "houses": [
+   "Brune of Brownhollow"
+  ],
+  "births": [
+   "Brune of Brownhollow"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "brune-of-dyre-den",
+  "name": "House Brune of Dyre Den",
+  "region": "The Crownlands",
+  "seat": "Dyre Den",
+  "lord": "",
+  "houses": [
+   "Brune of Dyre Den"
+  ],
+  "births": [
+   "Brune of Dyre Den"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "buckwell",
+  "name": "House Buckwell",
+  "region": "The Crownlands",
+  "seat": "Antlers",
+  "lord": "",
+  "houses": [
+   "Buckwell"
+  ],
+  "births": [
+   "Buckwell"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "bywater",
+  "name": "House Bywater",
+  "region": "The Crownlands",
+  "seat": "Village of House Bywater",
+  "lord": "Rykker",
+  "houses": [
+   "Bywater"
+  ],
+  "births": [
+   "Bywater"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "celtigar",
+  "name": "House Celtigar",
+  "region": "The Crownlands",
+  "seat": "Claw Isle",
+  "lord": "",
+  "houses": [
+   "Celtigar"
+  ],
+  "births": [
+   "Celtigar"
+  ],
+  "ground": "#b8323a",
+  "on": "#ffffff",
+  "line": "#b8323a"
+ },
+ {
+  "key": "chyttering",
+  "name": "House Chyttering",
+  "region": "The Crownlands",
+  "seat": "Village of House Chyttering",
+  "lord": "Sunglass",
+  "houses": [
+   "Chyttering"
+  ],
+  "births": [
+   "Chyttering"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "crabb",
+  "name": "House Crabb",
+  "region": "The Crownlands",
+  "seat": "The Whispers",
+  "lord": "Brune of Dyre Den",
+  "houses": [
+   "Crabb"
+  ],
+  "births": [
+   "Crabb"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "farring",
+  "name": "House Farring",
+  "region": "The Crownlands",
+  "seat": "Village of House Farring",
+  "lord": "Sunglass",
+  "houses": [
+   "Farring"
+  ],
+  "births": [
+   "Farring"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "follard",
+  "name": "House Follard",
+  "region": "The Crownlands",
+  "seat": "Village of House Follard",
+  "lord": "Sunglass",
+  "houses": [
+   "Follard"
+  ],
+  "births": [
+   "Follard"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "hayford",
+  "name": "House Hayford",
+  "region": "The Crownlands",
+  "seat": "Hayford",
+  "lord": "",
+  "houses": [
+   "Hayford"
+  ],
+  "births": [
+   "Hayford"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "hogg",
+  "name": "House Hogg",
+  "region": "The Crownlands",
+  "seat": "Sow's Horn",
+  "lord": "",
+  "houses": [
+   "Hogg"
+  ],
+  "births": [
+   "Hogg"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "longwaters",
+  "name": "House Longwaters",
+  "region": "The Crownlands",
+  "seat": "Village of House Longwaters",
+  "lord": "The crown",
+  "houses": [
+   "Longwaters"
+  ],
+  "births": [
+   "Longwaters"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "massey",
+  "name": "House Massey",
+  "region": "The Crownlands",
+  "seat": "Stonedance",
+  "lord": "",
+  "houses": [
+   "Massey"
+  ],
+  "births": [
+   "Massey"
+  ],
+  "ground": "#2a6b8c",
+  "on": "#ffffff",
+  "line": "#2a6b8c"
+ },
+ {
+  "key": "norcross",
+  "name": "House Norcross",
+  "region": "The Crownlands",
+  "seat": "Village of House Norcross",
+  "lord": "Hayford",
+  "houses": [
+   "Norcross"
+  ],
+  "births": [
+   "Norcross"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "peasebury",
+  "name": "House Peasebury",
+  "region": "The Crownlands",
+  "seat": "Poddingfield",
+  "lord": "The crown",
+  "houses": [
+   "Peasebury"
+  ],
+  "births": [
+   "Peasebury"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "rambton",
+  "name": "House Rambton",
+  "region": "The Crownlands",
+  "seat": "Rambton",
+  "lord": "Massey",
+  "houses": [
+   "Rambton"
+  ],
+  "births": [
+   "Rambton"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "rosby",
+  "name": "House Rosby",
+  "region": "The Crownlands",
+  "seat": "Rosby",
+  "lord": "",
+  "houses": [
+   "Rosby"
+  ],
+  "births": [
+   "Rosby"
+  ],
+  "ground": "#a12b3a",
+  "on": "#ffffff",
+  "line": "#a12b3a"
+ },
+ {
+  "key": "rykker",
+  "name": "House Rykker",
+  "region": "The Crownlands",
+  "seat": "Duskendale",
+  "lord": "",
+  "houses": [
+   "Rykker"
+  ],
+  "births": [
+   "Rykker"
+  ],
+  "ground": "#33538c",
+  "on": "#ffffff",
+  "line": "#476498"
+ },
+ {
+  "key": "seaworth",
+  "name": "House Seaworth",
+  "region": "The Crownlands",
+  "seat": "Dragonstone",
+  "lord": "",
+  "houses": [
+   "Seaworth"
+  ],
+  "births": [
+   "Seaworth"
+  ],
+  "ground": "#4b5560",
+  "on": "#ffffff",
+  "line": "#5d6670"
+ },
+ {
+  "key": "staunton",
+  "name": "House Staunton",
+  "region": "The Crownlands",
+  "seat": "Rook's Rest",
+  "lord": "",
+  "houses": [
+   "Staunton"
+  ],
+  "births": [
+   "Staunton"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "stokeworth",
+  "name": "House Stokeworth",
+  "region": "The Crownlands",
+  "seat": "Stokeworth",
+  "lord": "",
+  "houses": [
+   "Stokeworth"
+  ],
+  "births": [
+   "Stokeworth"
+  ],
+  "ground": "#4f8a4a",
+  "on": "#14120f",
+  "line": "#4f8a4a"
+ },
+ {
+  "key": "sunglass",
+  "name": "House Sunglass",
+  "region": "The Crownlands",
+  "seat": "Sweetport Sound",
+  "lord": "",
+  "houses": [
+   "Sunglass"
+  ],
+  "births": [
+   "Sunglass"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "velaryon",
+  "name": "House Velaryon",
+  "region": "The Crownlands",
+  "seat": "High Tide",
+  "lord": "",
+  "houses": [
+   "Velaryon"
+  ],
+  "births": [
+   "Velaryon"
+  ],
+  "ground": "#1f8a94",
+  "on": "#14120f",
+  "line": "#1f8a94"
+ },
+ {
+  "key": "wode",
+  "name": "House Wode",
+  "region": "The Crownlands",
+  "seat": "Briarwhite",
+  "lord": "Hogg",
+  "houses": [
+   "Wode"
+  ],
+  "births": [
+   "Wode"
+  ],
+  "ground": "#5a4a78",
+  "on": "#ffffff",
+  "line": "#6a5c86"
+ },
+ {
+  "key": "buckler",
+  "name": "House Buckler",
+  "region": "The Stormlands",
+  "seat": "Bronzegate",
+  "lord": "",
+  "houses": [
+   "Buckler"
+  ],
+  "births": [
+   "Buckler"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "caron",
+  "name": "House Caron",
+  "region": "The Stormlands",
+  "seat": "Nightsong",
+  "lord": "",
+  "houses": [
+   "Caron"
+  ],
+  "births": [
+   "Caron"
+  ],
+  "ground": "#c9a51c",
+  "on": "#14120f",
+  "line": "#a38516"
+ },
+ {
+  "key": "connington",
+  "name": "House Connington",
+  "region": "The Stormlands",
+  "seat": "Griffin's Roost",
+  "lord": "",
+  "houses": [
+   "Connington"
+  ],
+  "births": [
+   "Connington"
+  ],
+  "ground": "#b3302f",
+  "on": "#ffffff",
+  "line": "#b3302f"
+ },
+ {
+  "key": "dondarrion",
+  "name": "House Dondarrion",
+  "region": "The Stormlands",
+  "seat": "Blackhaven",
+  "lord": "",
+  "houses": [
+   "Dondarrion"
+  ],
+  "births": [
+   "Dondarrion"
+  ],
+  "ground": "#4a2f6e",
+  "on": "#ffffff",
+  "line": "#6c5789"
+ },
+ {
+  "key": "errol",
+  "name": "House Errol",
+  "region": "The Stormlands",
+  "seat": "Haystack Hall",
+  "lord": "",
+  "houses": [
+   "Errol"
+  ],
+  "births": [
+   "Errol"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "estermont",
+  "name": "House Estermont",
+  "region": "The Stormlands",
+  "seat": "Greenstone",
+  "lord": "",
+  "houses": [
+   "Estermont"
+  ],
+  "births": [
+   "Estermont"
+  ],
+  "ground": "#2f7f4a",
+  "on": "#ffffff",
+  "line": "#2f7f4a"
+ },
+ {
+  "key": "fell",
+  "name": "House Fell",
+  "region": "The Stormlands",
+  "seat": "Felwood",
+  "lord": "",
+  "houses": [
+   "Fell"
+  ],
+  "births": [
+   "Fell"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "grandison",
+  "name": "House Grandison",
+  "region": "The Stormlands",
+  "seat": "Village of House Grandison",
+  "lord": "Connington",
+  "houses": [
+   "Grandison"
+  ],
+  "births": [
+   "Grandison"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "hasty",
+  "name": "House Hasty",
+  "region": "The Stormlands",
+  "seat": "Village of House Hasty",
+  "lord": "Errol",
+  "houses": [
+   "Hasty"
+  ],
+  "births": [
+   "Hasty"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "horpe",
+  "name": "House Horpe",
+  "region": "The Stormlands",
+  "seat": "Village of House Horpe",
+  "lord": "Caron",
+  "houses": [
+   "Horpe"
+  ],
+  "births": [
+   "Horpe"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "mertyns",
+  "name": "House Mertyns",
+  "region": "The Stormlands",
+  "seat": "Mistwood",
+  "lord": "",
+  "houses": [
+   "Mertyns"
+  ],
+  "births": [
+   "Mertyns"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "morrigen",
+  "name": "House Morrigen",
+  "region": "The Stormlands",
+  "seat": "Crow's Nest",
+  "lord": "",
+  "houses": [
+   "Morrigen"
+  ],
+  "births": [
+   "Morrigen"
+  ],
+  "ground": "#3f7a55",
+  "on": "#ffffff",
+  "line": "#3f7a55"
+ },
+ {
+  "key": "penrose",
+  "name": "House Penrose",
+  "region": "The Stormlands",
+  "seat": "Village of House Penrose",
+  "lord": "Baratheon of Dragonstone",
+  "houses": [
+   "Penrose"
+  ],
+  "births": [
+   "Penrose"
+  ],
+  "ground": "#a55a2f",
+  "on": "#ffffff",
+  "line": "#a55a2f"
+ },
+ {
+  "key": "rogers",
+  "name": "House Rogers",
+  "region": "The Stormlands",
+  "seat": "Village of House Rogers",
+  "lord": "Mertyns",
+  "houses": [
+   "Rogers"
+  ],
+  "births": [
+   "Rogers"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "selmy",
+  "name": "House Selmy",
+  "region": "The Stormlands",
+  "seat": "Harvest Hall",
+  "lord": "",
+  "houses": [
+   "Selmy"
+  ],
+  "births": [
+   "Selmy"
+  ],
+  "ground": "#7a4a1f",
+  "on": "#ffffff",
+  "line": "#875c35"
+ },
+ {
+  "key": "staedmon",
+  "name": "House Staedmon",
+  "region": "The Stormlands",
+  "seat": "Broad Arch",
+  "lord": "",
+  "houses": [
+   "Staedmon"
+  ],
+  "births": [
+   "Staedmon"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "swann",
+  "name": "House Swann",
+  "region": "The Stormlands",
+  "seat": "Stonehelm",
+  "lord": "",
+  "houses": [
+   "Swann"
+  ],
+  "births": [
+   "Swann"
+  ],
+  "ground": "#2f2f33",
+  "on": "#ffffff",
+  "line": "#575759"
+ },
+ {
+  "key": "tarth",
+  "name": "House Tarth",
+  "region": "The Stormlands",
+  "seat": "Evenfall Hall",
+  "lord": "",
+  "houses": [
+   "Tarth"
+  ],
+  "births": [
+   "Tarth"
+  ],
+  "ground": "#c24a7a",
+  "on": "#ffffff",
+  "line": "#c24a7a"
+ },
+ {
+  "key": "trant",
+  "name": "House Trant",
+  "region": "The Stormlands",
+  "seat": "Gallowsgrey",
+  "lord": "",
+  "houses": [
+   "Trant"
+  ],
+  "births": [
+   "Trant"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "whitehead",
+  "name": "House Whitehead",
+  "region": "The Stormlands",
+  "seat": "Weeping Town",
+  "lord": "",
+  "houses": [
+   "Whitehead"
+  ],
+  "births": [
+   "Whitehead"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "wylde",
+  "name": "House Wylde",
+  "region": "The Stormlands",
+  "seat": "Rain House",
+  "lord": "",
+  "houses": [
+   "Wylde"
+  ],
+  "births": [
+   "Wylde"
+  ],
+  "ground": "#b8860b",
+  "on": "#14120f",
+  "line": "#b8860b"
+ },
+ {
+  "key": "tyrell",
+  "name": "House Tyrell",
+  "region": "The Reach",
+  "seat": "Highgarden",
+  "houses": [
+   "Tyrell"
+  ],
+  "births": [
+   "Tyrell"
+  ],
+  "ground": "#2c7a3f",
+  "on": "#ffffff",
+  "line": "#3f9a54",
+  "great": true
+ },
+ {
+  "key": "ashford",
+  "name": "House Ashford",
+  "region": "The Reach",
+  "seat": "Ashford",
+  "lord": "",
+  "houses": [
+   "Ashford"
+  ],
+  "births": [
+   "Ashford"
+  ],
+  "ground": "#c9661f",
+  "on": "#14120f",
+  "line": "#c9661f"
+ },
+ {
+  "key": "beesbury",
+  "name": "House Beesbury",
+  "region": "The Reach",
+  "seat": "Honeyholt",
+  "lord": "",
+  "houses": [
+   "Beesbury"
+  ],
+  "births": [
+   "Beesbury"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "blackbar",
+  "name": "House Blackbar",
+  "region": "The Reach",
+  "seat": "Bandallon",
+  "lord": "",
+  "houses": [
+   "Blackbar"
+  ],
+  "births": [
+   "Blackbar"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "bulwer",
+  "name": "House Bulwer",
+  "region": "The Reach",
+  "seat": "Blackcrown",
+  "lord": "",
+  "houses": [
+   "Bulwer"
+  ],
+  "births": [
+   "Bulwer"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "caswell",
+  "name": "House Caswell",
+  "region": "The Reach",
+  "seat": "Bitterbridge",
+  "lord": "",
+  "houses": [
+   "Caswell"
+  ],
+  "births": [
+   "Caswell"
+  ],
+  "ground": "#d2b13a",
+  "on": "#14120f",
+  "line": "#aa8f2f"
+ },
+ {
+  "key": "chester",
+  "name": "House Chester",
+  "region": "The Reach",
+  "seat": "Village of House Chester",
+  "lord": "Oakheart",
+  "houses": [
+   "Chester"
+  ],
+  "births": [
+   "Chester"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "cobb",
+  "name": "House Cobb",
+  "region": "The Reach",
+  "seat": "Village of House Cobb",
+  "lord": "Caswell",
+  "houses": [
+   "Cobb"
+  ],
+  "births": [
+   "Cobb"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "costayne",
+  "name": "House Costayne",
+  "region": "The Reach",
+  "seat": "Three Towers",
+  "lord": "",
+  "houses": [
+   "Costayne"
+  ],
+  "births": [
+   "Costayne"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "crane",
+  "name": "House Crane",
+  "region": "The Reach",
+  "seat": "Red Lake",
+  "lord": "",
+  "houses": [
+   "Crane"
+  ],
+  "births": [
+   "Crane"
+  ],
+  "ground": "#7ba3c4",
+  "on": "#14120f",
+  "line": "#6f93b0"
+ },
+ {
+  "key": "cuy",
+  "name": "House Cuy",
+  "region": "The Reach",
+  "seat": "Sunhouse",
+  "lord": "",
+  "houses": [
+   "Cuy"
+  ],
+  "births": [
+   "Cuy"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "florent",
+  "name": "House Florent",
+  "region": "The Reach",
+  "seat": "Brightwater Keep",
+  "lord": "",
+  "houses": [
+   "Florent"
+  ],
+  "births": [
+   "Florent"
+  ],
+  "ground": "#c0562a",
+  "on": "#ffffff",
+  "line": "#c0562a"
+ },
+ {
+  "key": "footly",
+  "name": "House Footly",
+  "region": "The Reach",
+  "seat": "Tumbleton",
+  "lord": "",
+  "houses": [
+   "Footly"
+  ],
+  "births": [
+   "Footly"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "fossoway-of-cider-hall",
+  "name": "House Fossoway of Cider Hall",
+  "region": "The Reach",
+  "seat": "Cider Hall",
+  "lord": "",
+  "houses": [
+   "Fossoway of Cider Hall"
+  ],
+  "births": [
+   "Fossoway of Cider Hall"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "fossoway-of-new-barrel",
+  "name": "House Fossoway of New Barrel",
+  "region": "The Reach",
+  "seat": "New Barrel",
+  "lord": "Fossoway of Cider Hall",
+  "houses": [
+   "Fossoway of New Barrel"
+  ],
+  "births": [
+   "Fossoway of New Barrel"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "graceford",
+  "name": "House Graceford",
+  "region": "The Reach",
+  "seat": "Village of House Graceford",
+  "lord": "Merryweather",
+  "houses": [
+   "Graceford"
+  ],
+  "births": [
+   "Graceford"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "grimm",
+  "name": "House Grimm",
+  "region": "The Reach",
+  "seat": "Grimston",
+  "lord": "",
+  "houses": [
+   "Grimm"
+  ],
+  "births": [
+   "Grimm"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "hewett",
+  "name": "House Hewett",
+  "region": "The Reach",
+  "seat": "Hewett's Town",
+  "lord": "",
+  "houses": [
+   "Hewett"
+  ],
+  "births": [
+   "Hewett"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "hightower",
+  "name": "House Hightower",
+  "region": "The Reach",
+  "seat": "Oldtown",
+  "lord": "",
+  "houses": [
+   "Hightower"
+  ],
+  "births": [
+   "Hightower"
+  ],
+  "ground": "#7b8288",
+  "on": "#14120f",
+  "line": "#7b8288"
+ },
+ {
+  "key": "hunt",
+  "name": "House Hunt",
+  "region": "The Reach",
+  "seat": "Village of House Hunt",
+  "lord": "Tarly",
+  "houses": [
+   "Hunt"
+  ],
+  "births": [
+   "Hunt"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "meadows",
+  "name": "House Meadows",
+  "region": "The Reach",
+  "seat": "Grassy Vale",
+  "lord": "",
+  "houses": [
+   "Meadows"
+  ],
+  "births": [
+   "Meadows"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "merryweather",
+  "name": "House Merryweather",
+  "region": "The Reach",
+  "seat": "Longtable",
+  "lord": "",
+  "houses": [
+   "Merryweather"
+  ],
+  "births": [
+   "Merryweather"
+  ],
+  "ground": "#c98a1c",
+  "on": "#14120f",
+  "line": "#b57c19"
+ },
+ {
+  "key": "mullendore",
+  "name": "House Mullendore",
+  "region": "The Reach",
+  "seat": "Uplands",
+  "lord": "",
+  "houses": [
+   "Mullendore"
+  ],
+  "births": [
+   "Mullendore"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "oakheart",
+  "name": "House Oakheart",
+  "region": "The Reach",
+  "seat": "Old Oak",
+  "lord": "",
+  "houses": [
+   "Oakheart"
+  ],
+  "births": [
+   "Oakheart"
+  ],
+  "ground": "#b58a1c",
+  "on": "#14120f",
+  "line": "#b58a1c"
+ },
+ {
+  "key": "peake",
+  "name": "House Peake",
+  "region": "The Reach",
+  "seat": "Starpike",
+  "lord": "",
+  "houses": [
+   "Peake"
+  ],
+  "births": [
+   "Peake"
+  ],
+  "ground": "#c4641c",
+  "on": "#14120f",
+  "line": "#c4641c"
+ },
+ {
+  "key": "redwyne",
+  "name": "House Redwyne",
+  "region": "The Reach",
+  "seat": "Vinetown",
+  "lord": "",
+  "houses": [
+   "Redwyne"
+  ],
+  "births": [
+   "Redwyne"
+  ],
+  "ground": "#5b2a6e",
+  "on": "#ffffff",
+  "line": "#7a5289"
+ },
+ {
+  "key": "rowan",
+  "name": "House Rowan",
+  "region": "The Reach",
+  "seat": "Goldengrove",
+  "lord": "",
+  "houses": [
+   "Rowan"
+  ],
+  "births": [
+   "Rowan"
+  ],
+  "ground": "#c9a93a",
+  "on": "#14120f",
+  "line": "#a3892f"
+ },
+ {
+  "key": "serry",
+  "name": "House Serry",
+  "region": "The Reach",
+  "seat": "Village of House Serry",
+  "lord": "Grimm",
+  "houses": [
+   "Serry"
+  ],
+  "births": [
+   "Serry"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "stackhouse",
+  "name": "House Stackhouse",
+  "region": "The Reach",
+  "seat": "Stackhouse",
+  "lord": "",
+  "houses": [
+   "Stackhouse"
+  ],
+  "births": [
+   "Stackhouse"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "tarly",
+  "name": "House Tarly",
+  "region": "The Reach",
+  "seat": "Horn Hill",
+  "lord": "",
+  "houses": [
+   "Tarly"
+  ],
+  "births": [
+   "Tarly"
+  ],
+  "ground": "#3f6b2f",
+  "on": "#ffffff",
+  "line": "#3f6b2f"
+ },
+ {
+  "key": "varner",
+  "name": "House Varner",
+  "region": "The Reach",
+  "seat": "Village of House Varner",
+  "lord": "Footly",
+  "houses": [
+   "Varner"
+  ],
+  "births": [
+   "Varner"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "vyrwel",
+  "name": "House Vyrwel",
+  "region": "The Reach",
+  "seat": "Darkdell",
+  "lord": "Tyrell",
+  "houses": [
+   "Vyrwel"
+  ],
+  "births": [
+   "Vyrwel"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "webber",
+  "name": "House Webber",
+  "region": "The Reach",
+  "seat": "Coldmoat",
+  "lord": "",
+  "houses": [
+   "Webber"
+  ],
+  "births": [
+   "Webber"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "willum",
+  "name": "House Willum",
+  "region": "The Reach",
+  "seat": "Village of House Willum",
+  "lord": "Hewett",
+  "houses": [
+   "Willum"
+  ],
+  "births": [
+   "Willum"
+  ],
+  "ground": "#4b7d3c",
+  "on": "#ffffff",
+  "line": "#4b7d3c"
+ },
+ {
+  "key": "martell",
+  "name": "House Martell",
+  "region": "Dorne",
+  "seat": "Sunspear",
+  "houses": [
+   "Martell"
+  ],
+  "births": [
+   "Martell"
+  ],
+  "ground": "#ef7d22",
+  "on": "#2b0f00",
+  "line": "#c85e0c",
+  "great": true
+ },
+ {
+  "key": "allyrion",
+  "name": "House Allyrion",
+  "region": "Dorne",
+  "seat": "Godsgrace",
+  "lord": "",
+  "houses": [
+   "Allyrion"
+  ],
+  "births": [
+   "Allyrion"
+  ],
+  "ground": "#a62f2f",
+  "on": "#ffffff",
+  "line": "#a62f2f"
+ },
+ {
+  "key": "blackmont",
+  "name": "House Blackmont",
+  "region": "Dorne",
+  "seat": "Blackmont",
+  "lord": "",
+  "houses": [
+   "Blackmont"
+  ],
+  "births": [
+   "Blackmont"
+  ],
+  "ground": "#c7a02c",
+  "on": "#14120f",
+  "line": "#a18224"
+ },
+ {
+  "key": "dalt",
+  "name": "House Dalt",
+  "region": "Dorne",
+  "seat": "Lemonwood",
+  "lord": "",
+  "houses": [
+   "Dalt"
+  ],
+  "births": [
+   "Dalt"
+  ],
+  "ground": "#8a3f7a",
+  "on": "#ffffff",
+  "line": "#8a3f7a"
+ },
+ {
+  "key": "dayne",
+  "name": "House Dayne",
+  "region": "Dorne",
+  "seat": "Starfall",
+  "lord": "",
+  "houses": [
+   "Dayne"
+  ],
+  "births": [
+   "Dayne"
+  ],
+  "ground": "#8a7bb5",
+  "on": "#14120f",
+  "line": "#8a7bb5"
+ },
+ {
+  "key": "dayne-of-high-hermitage",
+  "name": "House Dayne of High Hermitage",
+  "region": "Dorne",
+  "seat": "High Hermitage",
+  "lord": "",
+  "houses": [
+   "Dayne of High Hermitage"
+  ],
+  "births": [
+   "Dayne of High Hermitage"
+  ],
+  "ground": "#5f5488",
+  "on": "#ffffff",
+  "line": "#5f5488"
+ },
+ {
+  "key": "drinkwater",
+  "name": "House Drinkwater",
+  "region": "Dorne",
+  "seat": "Village of House Drinkwater",
+  "lord": "Yronwood",
+  "houses": [
+   "Drinkwater"
+  ],
+  "births": [
+   "Drinkwater"
+  ],
+  "ground": "#c4601d",
+  "on": "#14120f",
+  "line": "#c4601d"
+ },
+ {
+  "key": "fowler",
+  "name": "House Fowler",
+  "region": "Dorne",
+  "seat": "Skyreach",
+  "lord": "",
+  "houses": [
+   "Fowler"
+  ],
+  "births": [
+   "Fowler"
+  ],
+  "ground": "#4a7fa6",
+  "on": "#ffffff",
+  "line": "#4a7fa6"
+ },
+ {
+  "key": "gargalen",
+  "name": "House Gargalen",
+  "region": "Dorne",
+  "seat": "Salt Shore",
+  "lord": "",
+  "houses": [
+   "Gargalen"
+  ],
+  "births": [
+   "Gargalen"
+  ],
+  "ground": "#c4601d",
+  "on": "#14120f",
+  "line": "#c4601d"
+ },
+ {
+  "key": "jordayne",
+  "name": "House Jordayne",
+  "region": "Dorne",
+  "seat": "The Tor",
+  "lord": "",
+  "houses": [
+   "Jordayne"
+  ],
+  "births": [
+   "Jordayne"
+  ],
+  "ground": "#3a8a5a",
+  "on": "#14120f",
+  "line": "#3a8a5a"
+ },
+ {
+  "key": "ladybright",
+  "name": "House Ladybright",
+  "region": "Dorne",
+  "seat": "Village of House Ladybright",
+  "lord": "Santagar",
+  "houses": [
+   "Ladybright"
+  ],
+  "births": [
+   "Ladybright"
+  ],
+  "ground": "#c4601d",
+  "on": "#14120f",
+  "line": "#c4601d"
+ },
+ {
+  "key": "manwoody",
+  "name": "House Manwoody",
+  "region": "Dorne",
+  "seat": "Kingsgrave",
+  "lord": "",
+  "houses": [
+   "Manwoody"
+  ],
+  "births": [
+   "Manwoody"
+  ],
+  "ground": "#3a3a3c",
+  "on": "#ffffff",
+  "line": "#606062"
+ },
+ {
+  "key": "qorgyle",
+  "name": "House Qorgyle",
+  "region": "Dorne",
+  "seat": "Sandstone",
+  "lord": "",
+  "houses": [
+   "Qorgyle"
+  ],
+  "births": [
+   "Qorgyle"
+  ],
+  "ground": "#a5281f",
+  "on": "#ffffff",
+  "line": "#a5281f"
+ },
+ {
+  "key": "santagar",
+  "name": "House Santagar",
+  "region": "Dorne",
+  "seat": "Spottswood",
+  "lord": "",
+  "houses": [
+   "Santagar"
+  ],
+  "births": [
+   "Santagar"
+  ],
+  "ground": "#c9a22c",
+  "on": "#14120f",
+  "line": "#a38324"
+ },
+ {
+  "key": "toland",
+  "name": "House Toland",
+  "region": "Dorne",
+  "seat": "Ghost Hill",
+  "lord": "",
+  "houses": [
+   "Toland"
+  ],
+  "births": [
+   "Toland"
+  ],
+  "ground": "#4a8a3a",
+  "on": "#14120f",
+  "line": "#4a8a3a"
+ },
+ {
+  "key": "uller",
+  "name": "House Uller",
+  "region": "Dorne",
+  "seat": "Hellholt",
+  "lord": "",
+  "houses": [
+   "Uller"
+  ],
+  "births": [
+   "Uller"
+  ],
+  "ground": "#c4771c",
+  "on": "#14120f",
+  "line": "#c4771c"
+ },
+ {
+  "key": "vaith",
+  "name": "House Vaith",
+  "region": "Dorne",
+  "seat": "Vaith",
+  "lord": "",
+  "houses": [
+   "Vaith"
+  ],
+  "births": [
+   "Vaith"
+  ],
+  "ground": "#c4601d",
+  "on": "#14120f",
+  "line": "#c4601d"
+ },
+ {
+  "key": "wyl",
+  "name": "House Wyl",
+  "region": "Dorne",
+  "seat": "Wyl",
+  "lord": "",
+  "houses": [
+   "Wyl"
+  ],
+  "births": [
+   "Wyl"
+  ],
+  "ground": "#c4601d",
+  "on": "#14120f",
+  "line": "#c4601d"
+ },
+ {
+  "key": "yronwood",
+  "name": "House Yronwood",
+  "region": "Dorne",
+  "seat": "Yronwood",
+  "lord": "",
+  "houses": [
+   "Yronwood"
+  ],
+  "births": [
+   "Yronwood"
+  ],
+  "ground": "#3b3430",
+  "on": "#ffffff",
+  "line": "#615a58"
+ },
+ {
+  "key": "devyns-people",
+  "name": "Devyn's people",
+  "region": "Beyond the Wall",
+  "seat": "Frozen Shore camp",
+  "lord": "",
+  "houses": [
+   "Devyn's people"
+  ],
+  "births": [
+   "Devyn's people"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ },
+ {
+  "key": "harmas-band",
+  "name": "Harma's band",
+  "region": "Beyond the Wall",
+  "seat": "Hardhome",
+  "lord": "",
+  "houses": [
+   "Harma's band"
+  ],
+  "births": [
+   "Harma's band"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ },
+ {
+  "key": "mance-rayders-band",
+  "name": "Mance Rayder's band",
+  "region": "Beyond the Wall",
+  "seat": "Milkwater Camp",
+  "lord": "",
+  "houses": [
+   "Mance Rayder's band"
+  ],
+  "births": [
+   "Mance Rayder's band"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ },
+ {
+  "key": "the-frozen-shore",
+  "name": "The Frozen Shore",
+  "region": "Beyond the Wall",
+  "seat": "Walrus Hall",
+  "lord": "",
+  "houses": [
+   "The Frozen Shore"
+  ],
+  "births": [
+   "The Frozen Shore"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ },
+ {
+  "key": "the-hornfoots",
+  "name": "The Hornfoots",
+  "region": "Beyond the Wall",
+  "seat": "Hornfoot Hold",
+  "lord": "",
+  "houses": [
+   "The Hornfoots"
+  ],
+  "births": [
+   "The Hornfoots"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ },
+ {
+  "key": "the-lord-of-bones-band",
+  "name": "The Lord of Bones' band",
+  "region": "Beyond the Wall",
+  "seat": "Fist of the First Men",
+  "lord": "",
+  "houses": [
+   "The Lord of Bones' band"
+  ],
+  "births": [
+   "The Lord of Bones' band"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ },
+ {
+  "key": "the-nightrunners",
+  "name": "The Nightrunners",
+  "region": "Beyond the Wall",
+  "seat": "Nightrunner Camp",
+  "lord": "",
+  "houses": [
+   "The Nightrunners"
+  ],
+  "births": [
+   "The Nightrunners"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ },
+ {
+  "key": "the-cave-dwellers",
+  "name": "The cave dwellers",
+  "region": "Beyond the Wall",
+  "seat": "Cave-dweller Hold",
+  "lord": "",
+  "houses": [
+   "The cave dwellers"
+  ],
+  "births": [
+   "The cave dwellers"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ },
+ {
+  "key": "the-ice-river-clans",
+  "name": "The ice-river clans",
+  "region": "Beyond the Wall",
+  "seat": "Ice River Hold",
+  "lord": "",
+  "houses": [
+   "The ice-river clans"
+  ],
+  "births": [
+   "The ice-river clans"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ },
+ {
+  "key": "thenn",
+  "name": "The people of Thenn",
+  "region": "Beyond the Wall",
+  "seat": "Thenn",
+  "lord": "",
+  "houses": [
+   "Thenn"
+  ],
+  "births": [
+   "Thenn"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ },
+ {
+  "key": "tormunds-band",
+  "name": "Tormund's band",
+  "region": "Beyond the Wall",
+  "seat": "Ruddy Hall",
+  "lord": "",
+  "houses": [
+   "Tormund's band"
+  ],
+  "births": [
+   "Tormund's band"
+  ],
+  "ground": "#5f7c86",
+  "on": "#ffffff",
+  "line": "#5f7c86"
+ }
+]

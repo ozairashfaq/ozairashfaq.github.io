@@ -1,0 +1,110 @@
+/* The world is dark and the only ornament is light. Ember is used for light, focus and nothing else. */
+@property --r{syntax:"<percentage>";inherits:true;initial-value:150%}
+:root{color-scheme:dark;--night:#0e1417;--deep:#090d10;--text:#d9d8cf;--soft:#98a3a5;--ember:#e8ac66;--line:#d9d8cf26;--display:Grenze,Alegreya,Georgia,serif;--gut:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scrollbar-color:#3a4549 var(--night)}
+::selection{background:var(--ember);color:#14100a}
+body{margin:0;background:var(--night);color:var(--text);font:18px/1.6 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+img,canvas{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;text-decoration-color:var(--soft)}a:hover{text-decoration-color:var(--ember)}
+:focus-visible{outline:2px solid var(--ember);outline-offset:4px}
+h1,h2,h3{font-family:var(--display);font-weight:600;line-height:1;margin:0;text-wrap:balance;letter-spacing:-.005em}
+h1{font-size:clamp(58px,8vw,124px);line-height:.88}
+h2{font-size:clamp(40px,5vw,72px)}
+h3{font-size:clamp(31px,3vw,44px)}
+p{margin:0;max-width:50ch;text-wrap:pretty}p+p{margin-top:14px}
+.lead{padding:0 var(--gut)}#places>.lead{max-width:calc(6.2em + var(--gut));margin-bottom:clamp(48px,7vw,110px)}#places{padding-bottom:40px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:8px 22px;border:1px solid #d9d8cf80;background:#0e141766;color:var(--text);font:500 18px/1.2 "Alegreya Sans",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--ember);border-color:var(--ember);color:#14100a}
+
+nav{position:relative;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:0 30px;padding:16px var(--gut)}
+nav a{min-height:44px;display:inline-flex;align-items:center;text-decoration:none}
+nav a:hover,nav [aria-current]{text-decoration:underline;text-underline-offset:7px;text-decoration-color:var(--ember)}
+nav .home{font:600 24px/1 var(--display);margin-right:auto}
+
+/* opening picture: the script lights it by torch; without script it is simply a dim picture */
+.hero{position:relative;height:100svh;min-height:620px;max-height:1200px;display:flex;flex-direction:column;overflow:hidden;background:var(--deep)}
+.hero.low{height:78svh;min-height:520px}
+.torch{position:absolute;inset:0}.torch img,.torch canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.torch img{filter:brightness(.3) saturate(.55)}.torch canvas{opacity:0;transition:opacity 1.6s cubic-bezier(.16,1,.3,1)}.torch.on canvas{opacity:1}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:22%;background:linear-gradient(#0e141700,var(--night));pointer-events:none}
+.title{position:relative;z-index:2;padding:clamp(10px,7vh,90px) var(--gut) 0;pointer-events:none}.title a{pointer-events:auto}
+.title p{font-size:clamp(20px,1.7vw,25px);line-height:1.35;max-width:31ch;margin:22px 0 30px}
+.now{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 24vw;padding:clamp(56px,8vw,120px) var(--gut) clamp(80px,11vw,176px)}
+.now p{margin:0}.now p:first-child{font:400 clamp(26px,2.5vw,37px)/1.22 var(--display);max-width:26ch}.now p:last-child{color:#b9c0bf}
+
+/* the Kingsroad: the stones from the game, drawn by site.js behind everything else */
+body{position:relative}#road{position:absolute;left:0;top:0;width:100%;z-index:0;pointer-events:none;max-width:none}
+main,footer{position:relative}main>*{position:relative;z-index:1}footer,.hero{z-index:2}.hero{position:relative}
+
+/* places: night at first, then light spreads from the gate outwards */
+.shot{position:relative;overflow:hidden;background:var(--deep)}
+.zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.zoom img{width:100%}
+.zoom:focus-visible{outline-offset:-6px}
+.shot .zoom img{height:100%;object-fit:cover;filter:saturate(.86) brightness(.88)}
+.dark{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--x) var(--y),#0a101600 calc(var(--r) - 62%),#0a1016eb var(--r))}
+.plate{display:grid;grid-template-columns:minmax(0,1fr) 56vw;gap:0 calc(19vw + 10px);align-items:center;margin:0 0 clamp(200px,24vw,400px) var(--gut)}
+.plate.left{grid-template-columns:56vw minmax(0,1fr);margin:0 var(--gut) clamp(200px,24vw,400px) 0}
+.plate .shot{grid-column:2;grid-row:1}.plate .say{grid-column:1;grid-row:1}.plate.left .shot{grid-column:1}.plate.left .say{grid-column:2}
+.plate .zoom{height:100%}.plate.big .shot{aspect-ratio:5/4;max-height:92vh;width:100%}
+.plate h3{font-size:clamp(34px,3.4vw,58px);line-height:.94}.plate.big h3{font-size:clamp(42px,4.4vw,76px)}.plate p{margin-top:16px}
+.steps{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:14px}
+.steps button{min-height:44px;padding:4px 0;border:0;background:none;color:#bfc6c4;font:inherit;cursor:pointer;text-align:left}
+.steps button:hover{color:#fff}.steps [aria-pressed=true]{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:var(--ember);text-decoration-thickness:2px;text-underline-offset:7px}
+.swap .zoom img{transition:opacity .28s}.swap .zoom img.out{opacity:0}
+
+.big .zoom img.whole{object-fit:contain}
+
+/* the night map: the land stays on the left, the kingdoms pass over the eastern sea */
+.realm{position:relative;background:#05090d}
+.view{position:sticky;top:0;height:100vh;overflow:hidden}.view canvas{width:100%;height:100%}
+.view:after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 90px 80px -60px var(--night),inset 0 -90px 80px -60px var(--night)}
+.view .name{position:absolute;left:0;top:0;z-index:2;margin:0;padding:3px 10px;background:#05090dd9;font-weight:700;opacity:0;pointer-events:none;white-space:nowrap}
+.over{position:absolute;inset:0 0 0 auto;width:35%;padding-right:var(--gut);pointer-events:none}.over a{pointer-events:auto}
+.intro{padding-top:16vh}.intro p{margin-top:16px}
+.over ol{list-style:none;margin:0;padding:0}.over li{position:absolute;pointer-events:auto;color:var(--soft);transition:color .4s}
+.over li h3{color:#aeb7b7;transition:color .4s}.over li p{margin:4px 0 0}.over li.here{color:var(--text)}.over li.here h3{color:#fff}
+.realm.still .view{position:relative;height:auto}
+
+#houses{padding:clamp(80px,11vw,170px) 0 clamp(0px,6vw,90px)}
+#houses .lead p{margin-top:16px;max-width:42ch}
+.find{padding:36px var(--gut) 60px}.find label{display:block;margin-bottom:8px}.find div{display:flex;gap:10px;max-width:min(560px,44vw)}
+.find input{flex:1;min-height:48px;padding:8px 16px;background:var(--deep);border:1px solid #d9d8cf66;border-radius:0;color:var(--text);font:inherit;caret-color:var(--ember)}.find input::placeholder{color:#8d999b}.find [role=status]{min-height:29px;margin:8px 0 0;color:var(--soft)}
+.great{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.great li{border-bottom:1px solid var(--line)}
+.great a{position:relative;isolation:isolate;display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:10px var(--gut) 14px;font:600 clamp(44px,6vw,88px)/1 var(--display);text-decoration:none}
+.great a:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--h),transparent 88%);opacity:.0;transition:opacity .35s}.great a:hover:before,.great a:focus-visible:before{opacity:.72}
+.great span{font:400 18px/1.4 "Alegreya Sans",sans-serif;color:var(--soft)}.great a:hover span,.great a:focus-visible span{color:var(--text)}
+
+#latest{display:grid;grid-template-columns:minmax(0,1fr) 49vw;gap:0 23vw;padding:clamp(100px,20vw,330px) var(--gut) clamp(80px,11vw,170px)}#latest h2{font-size:clamp(38px,3.8vw,60px);margin-bottom:28px}.three{display:grid;gap:64px}
+.three a{text-decoration:none}.three time{color:var(--soft)}.three h3{margin:6px 0 12px}.three a:hover h3{text-decoration:underline;text-decoration-color:var(--ember);text-decoration-thickness:2px;text-underline-offset:6px}
+footer{padding:36px var(--gut) 48px;background:var(--deep);color:var(--soft);font-size:16px}footer p{max-width:62ch}
+
+.day{display:grid;grid-template-columns:minmax(0,1fr) 58vw;gap:24px 21vw;padding:clamp(56px,7vw,110px) var(--gut) 0}.day:last-child{padding-bottom:clamp(80px,9vw,140px)}
+.day>h2{position:sticky;top:28px;align-self:start;font-size:clamp(34px,3.2vw,48px)}.day>h2 span{display:block;margin-top:8px;font:400 18px/1.4 "Alegreya Sans",sans-serif;color:var(--soft)}
+.day article{margin-bottom:clamp(64px,7vw,112px);scroll-margin-top:24px}.day article:last-child{margin:0}.day article h3{margin-bottom:14px}
+figure{margin:24px 0 0}figcaption{margin-top:9px;font-size:16px;color:var(--soft);max-width:56ch}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}.tall{max-width:820px}
+.compare{position:relative;--c:50%}.compare img{width:100%}.compare img+img{position:absolute;inset:0;clip-path:inset(0 calc(100% - var(--c)) 0 0)}
+.compare:after{content:"";position:absolute;inset:0 auto 0 var(--c);width:2px;margin-left:-1px;background:#fff;pointer-events:none}
+.compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}.compare:focus-within{outline:2px solid var(--ember);outline-offset:4px}
+
+.plan{padding:24px 0 80px}.plan h1{font-size:clamp(44px,5vw,72px)}.plan .lead p{margin:14px 0 28px}
+.map{overflow:auto;height:80vh;background:#cfe0ea;cursor:grab}.map img{max-width:none;width:100%;filter:saturate(.6) brightness(.9)}
+.tools{display:flex;gap:8px;padding:14px var(--gut)}.tools button{min-width:52px;min-height:48px;border:1px solid #d9d8cf80;background:none;color:inherit;font:500 24px/1 "Alegreya Sans",sans-serif;cursor:pointer}.tools button:hover{background:var(--ember);color:#14100a}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:20px 6vw;padding:20px var(--gut)}.legend ul{list-style:none;margin:0;padding:0}.legend li{position:relative;padding:2px 0 2px 32px}.legend i{position:absolute;left:2px;top:9px;width:14px;height:14px}
+
+dialog{border:0;padding:0;background:#070a0cf7;max-width:none;max-height:none;width:100%;height:100%;color:#fff}
+dialog img{width:100%;height:calc(100% - 64px);object-fit:contain}dialog p{margin:0;padding:8px 76px 8px 20px;max-width:none;height:64px;overflow:auto;font-size:16px}
+dialog button{position:absolute;right:8px;bottom:8px;width:48px;height:48px;border:1px solid #ffffff80;background:none;color:#fff;font-size:24px;cursor:pointer}
+
+@media(max-width:900px){
+nav{gap:0 22px;padding-top:12px}nav .home{width:100%}
+/* the road keeps to the left edge, everything else stays beside it */
+main{--gut-l:max(12vw,68px)}main .lead,.find,.now,.day,#latest,.legend{padding-left:var(--gut-l)}.plan .lead,.plan .legend{padding-left:var(--gut)}
+.now,.plate,.plate.left,#latest,.day,.legend{grid-template-columns:minmax(0,1fr)}.now,.day,#latest{gap:24px}#latest{gap:48px}
+.plate,.plate.left{margin:0 0 104px var(--gut-l)}.plate .shot,.plate.left .shot{grid-column:1;aspect-ratio:4/3}.plate.big .shot{aspect-ratio:1}.plate .say,.plate.left .say{grid-column:1;grid-row:2;padding:22px var(--gut) 0 0}
+.find div{max-width:560px}.great a{padding:14px var(--gut) 14px var(--gut-l)}
+.view{position:relative;height:auto}.view canvas{height:auto}.over{position:relative;width:auto;padding:0 var(--gut)}.realm{display:flex;flex-direction:column;padding-bottom:56px}.realm .over{display:contents}.intro{order:-1;padding:40px var(--gut) 24px}.over ol{padding:24px var(--gut) 0;display:grid;gap:26px}.over li{position:static;color:var(--text)}
+.day>h2{position:static}}
+@media(max-width:560px){.two{grid-template-columns:minmax(0,1fr)}.find div{flex-direction:column}.find .btn{justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
