@@ -34,6 +34,15 @@ function draw(ms){id=0;if(!stage||!stage.isConnected||document.hidden||!seen)ret
 const wake=()=>{if(ok)id||=requestAnimationFrame(draw)},room=new ResizeObserver(wake),eye=new IntersectionObserver(e=>{seen=e[e.length-1].isIntersecting;wake()});
 document.addEventListener('visibilitychange',wake);addEventListener('scroll',wake,{passive:true});
 function look(){const s=main.querySelector('.stage');if(!s||s===stage)return;stage=s;room.disconnect();eye.disconnect();seen=true;const k=document.getElementById('pick').value;
-  const told=list[k];main.querySelector('.arms')?.remove();if(told){const p=document.createElement('p');p.className='arms';p.textContent=({books:'Arms from the books: ',show:'Arms from the show: '}[told[0]]||'Arms made up by us: ')+told[1];s.after(p)}
+  const told=list[k];main.querySelector('.arms')?.remove();if(told){const p=document.createElement('p');p.className='arms';p.textContent=({books:'Arms from the books: ',show:'Arms from the show: '}[told[0]]||'Arms designed for AFOC: ')+told[1];s.after(p)}
   if(ok){main.prepend(canvas);room.observe(s);eye.observe(s);main.classList.add('hung');if(k!==key){key=k;hang(k)}wake()}}
 new MutationObserver(look).observe(main,{childList:true});look()})();
+
+// Joins the family trees to the encyclopedia: ?person=id opens that person, and the person's panel and the house's text link back.
+(()=>{const enc='../encyclopedia/index.html#',$=i=>document.getElementById(i),link=(h,t)=>{const a=document.createElement('a');a.href=enc+h;a.textContent=t;return a};let houses=null;
+const want=new URLSearchParams(location.search).get('person'),panel=$('info');let asked=want;
+const look=()=>{if(asked){const e=document.querySelector(`main .p[data-id="${CSS.escape(asked)}"]`);if(e){asked=null;setTimeout(()=>{e.click();e.closest('.stage')&&e.scrollIntoView({block:'center',inline:'center'})},60)}}
+  const on=document.querySelector('.p.on[data-id]');if(!panel.hidden&&on&&!panel.querySelector('.enc')){const p=document.createElement('p');p.className='enc';p.append(link('person/'+on.dataset.id,'Read more in the encyclopedia'));panel.append(p)}
+  const facts=$('facts'),k=$('pick').value;if(houses&&k&&facts.firstChild&&facts.dataset.enc!==k+facts.childNodes.length){facts.querySelector('.enc')?.remove();const h=houses[k];if(h){const a=link('house/'+h,'This house in the encyclopedia');a.className='enc';facts.append(' ',a)}facts.dataset.enc=k+facts.childNodes.length}};
+new MutationObserver(look).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['class','hidden']});
+fetch('../encyclopedia/data.json').then(r=>r.json()).then(d=>{houses={};for(const h of d.houses)if(h.tree&&!houses[h.tree])houses[h.tree]=h.k;look()}).catch(()=>{});look()})();

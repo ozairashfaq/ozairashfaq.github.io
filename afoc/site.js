@@ -31,6 +31,13 @@ for(const c of $$('.compare')){const i=$('input',c);i.oninput=()=>c.style.setPro
     const t=(H*.80-r.top)/(H*.62);e.style.setProperty('--r',(22+ease(Math.min(1,Math.max(0,t)))*112).toFixed(1)+'%')}};
   const ask=()=>due||=requestAnimationFrame(go);addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);go()}}
 
+// ---- the diary: cards in the order the visitor asks for
+{const pick=$('#order');if(pick){const ol=$('.cards ol'),tiles=$$('.card'),groups=['The land','The castles','The people','The tools'],n=t=>+t.dataset.n,by={old:(a,b)=>n(a)-n(b),new:(a,b)=>n(b)-n(a),group:(a,b)=>groups.indexOf(a.dataset.group)-groups.indexOf(b.dataset.group)||n(a)-n(b)};
+  const put=()=>{ol.append(...tiles.sort(by[pick.value]));};
+  pick.onchange=()=>{try{sessionStorage.setItem('order',pick.value)}catch(e){}$('.heard').textContent='Order changed: '+pick.selectedOptions[0].textContent.toLowerCase();
+    if(calm.matches||!document.startViewTransition)return put();tiles.forEach(t=>t.style.viewTransitionName='t'+t.dataset.n);document.startViewTransition(put).finished.finally(()=>tiles.forEach(t=>t.style.viewTransitionName=''))};
+  try{const was=sessionStorage.getItem('order');if(by[was]){pick.value=was;put()}else pick.value='old'}catch(e){}}}
+
 // ---- light on pictures and on the map, drawn by the graphics card. If any of it fails, the plain picture stays.
 const picture=async u=>createImageBitmap(await(await fetch(u)).blob());
 function card(canvas,frag,alpha=false,vert='attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;v.y=1.-v.y;gl_Position=vec4(p,0,1);}'){
@@ -154,7 +161,7 @@ for(const box of $$('.torch'))(async()=>{
       const f=Math.min(1,(p[1]-from)/(small?120:300),(end-p[1])/260,sea?p[1]<(sea[0]+sea[1])/2?(sea[0]-p[1])/240:(p[1]-sea[1])/240:1);for(const s of[-1,1])V.push(p[0]+dy*half*s,p[1]-dx*half*s,s*.5+.5,L/U/16,dx,dy,Math.max(0,f))});
     count=V.length/7;g.bindBuffer(g.ARRAY_BUFFER,mesh);g.bufferData(g.ARRAY_BUFFER,new Float32Array(V),g.STATIC_DRAW);
     const old=lamps;lamps=stops.map((e,i)=>{const[a,b]=y(e),h=$('h3,h2',e),v=h?(y(h)[0]+y(h)[1])/2:(a+b)/2,p=near(v);if(e.id==='houses'||e.matches('.now'))return null;
-      const side=small?1:e.matches('.left')||e.matches('.plate')?(e.matches('.left')?1:-1):1;return{x:p[0]+side*p[3]*U*(small?.5:.72),y:p[1]-side*p[2]*U*(small?.5:.72),on:old[i]?.on||0}});
+      const side=small?1:e.matches('.left')||e.matches('.plate')?(e.matches('.left')?1:-1):1;return{x:p[0]+side*p[3]*U*(small?.5:e.matches('.day article')?.58:.72),y:p[1]-side*p[2]*U*(small?.5:e.matches('.day article')?.58:.72),on:old[i]?.on||0}});
     top=-1e9;wake()};
   const near=v=>path[Math.min(path.length-1,Math.max(0,Math.round((v-path[0][1])/10)))];
   const frame=t=>{const vh=innerHeight,k=Math.min(devicePixelRatio||1,1.5);
