@@ -227,7 +227,7 @@
   "key": "dustin",
   "name": "House Dustin",
   "region": "The North",
-  "seat": "Barrowtown",
+  "seat": "Barrowton",
   "lord": "",
   "houses": [
    "Dustin"
@@ -4308,7 +4308,7 @@
   "key": "cobb",
   "name": "House Cobb",
   "region": "The Reach",
-  "seat": "Cobbfield",
+  "seat": "Bitterbridge",
   "lord": "Caswell",
   "houses": [
    "Cobb"
