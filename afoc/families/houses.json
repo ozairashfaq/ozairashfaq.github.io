@@ -115,8 +115,8 @@
   "key": "branch",
   "name": "House Branch",
   "region": "The North",
-  "seat": "Deepwood Motte",
-  "lord": "Glover",
+  "seat": "Branchwood",
+  "lord": "Stark",
   "houses": [
    "Branch"
   ],
@@ -243,8 +243,8 @@
   "key": "fenn",
   "name": "House Fenn",
   "region": "The North",
-  "seat": "Fennwick",
-  "lord": "Manderly",
+  "seat": "Greywater Watch",
+  "lord": "Reed",
   "houses": [
    "Fenn"
   ],
@@ -276,7 +276,7 @@
   "name": "House Forrester",
   "region": "The North",
   "seat": "Forrester Hall",
-  "lord": "Whitehill",
+  "lord": "Glover",
   "houses": [
    "Forrester"
   ],
